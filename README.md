@@ -4,7 +4,7 @@
 
 ## 桌面快捷入口
 
-微软桌面系统可以直接[下载安装文件](https://github.com/Jiangdaolai/jiangxiaodao-motion-library/releases/download/v1.0.1/install-public.cmd)。先按下方要求准备运行环境，并安装 Git（版本管理工具）。双击单独下载的 `install-public.cmd`，下载完成后桌面会出现「江小道动效素材库（公开版）」。双击桌面图标即可启动。
+微软桌面系统可以直接[下载安装文件](https://github.com/Jiangdaolai/jxd-vibemotion-library/releases/download/v1.0.2/install-public.cmd)。先按下方要求准备运行环境，并安装 Git（版本管理工具）。双击单独下载的 `install-public.cmd`，下载完成后桌面会出现「江小道动效素材库（公开版）」。双击桌面图标即可启动。
 
 已通过常规方式拉取或解压整个仓库时，直接双击项目里的「启动素材库.cmd」即可。首次启动会自动创建桌面入口，移动目录后再启动一次即可更新。仅拉取文件不会执行程序。
 

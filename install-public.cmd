@@ -2,7 +2,8 @@
 setlocal EnableExtensions DisableDelayedExpansion
 chcp 65001 >nul
 title 江小道动效素材库（公开版）
-set "repo=https://github.com/Jiangdaolai/jiangxiaodao-motion-library.git"
+set "repo=https://github.com/Jiangdaolai/jxd-vibemotion-library.git"
+set "oldrepo=https://github.com/Jiangdaolai/jiangxiaodao-motion-library.git"
 set "dest=%LOCALAPPDATA%\JiangXiaoDao\jiangxiaodao-motion-library"
 if exist "%~dp0data\blobs.json" if exist "%~dp0desktop.py" if exist "%~dp0bootstrap.py" if exist "%~dp0启动素材库.cmd" (
   set "dest=%~dp0."
@@ -16,8 +17,13 @@ if errorlevel 1 (
 if exist "%dest%\.git" (
   git.exe -C "%dest%" config --local --fixed-value --get remote.origin.url "%repo%" >nul
   if errorlevel 1 (
-    echo 目标位置已有其他项目，未覆盖任何文件。
-    goto failure
+    git.exe -C "%dest%" config --local --fixed-value --get remote.origin.url "%oldrepo%" >nul
+    if errorlevel 1 (
+      echo 目标位置已有其他项目，未覆盖任何文件。
+      goto failure
+    )
+    git.exe -C "%dest%" remote set-url origin "%repo%"
+    if errorlevel 1 goto failure
   )
   git.exe -C "%dest%" pull --ff-only origin main
   if errorlevel 1 goto failure
