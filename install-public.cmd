@@ -14,7 +14,7 @@ if errorlevel 1 (
   goto failure
 )
 if exist "%dest%\.git" (
-  git.exe -C "%dest%" remote get-url origin | findstr.exe /i /x /l /c:"%repo%" >nul
+  git.exe -C "%dest%" config --local --fixed-value --get remote.origin.url "%repo%" >nul
   if errorlevel 1 (
     echo 目标位置已有其他项目，未覆盖任何文件。
     goto failure
