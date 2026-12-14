@@ -1,0 +1,75 @@
+import {
+  type ComponentConfig,
+  FPS,
+  H,
+  sceneControls,
+  W,
+} from "@/lib/customizer-config";
+
+export const shedWeightConfig: ComponentConfig = {
+  componentName: "ShedWeight",
+  importPath: "@/components/remocn/shed-weight",
+  controls: {
+    theme: {
+      type: "enum",
+      default: "dark",
+      variants: {
+        dark: {},
+        light: {},
+      },
+      description: "Theme",
+    },
+    text: {
+      type: "text-content",
+      default: "Sharp at any size.",
+      description: "Text",
+    },
+    showSizes: {
+      type: "boolean",
+      default: true,
+      description: "Show sizes",
+    },
+    sizes: {
+      type: "number",
+      default: 6,
+      min: 0,
+      max: 18,
+      step: 1,
+      description: "Sizes",
+      hiddenFromList: false,
+    },
+    fontWeight: {
+      type: "number",
+      default: 460,
+      min: 200,
+      max: 800,
+      step: 20,
+      description: "Weight",
+      hiddenFromList: false,
+    },
+    ratio: {
+      type: "number",
+      default: 1.42,
+      min: 1.1,
+      max: 1.8,
+      step: 0.01,
+      description: "Size ratio",
+      hiddenFromList: false,
+    },
+    accent: { type: "color", default: undefined, description: "Accent" },
+    ...sceneControls({ font: "Bricolage Grotesque", grain: true }),
+    speed: {
+      type: "number",
+      default: 1,
+      min: 0.25,
+      max: 4,
+      step: 0.25,
+      description: "Speed",
+      hiddenFromList: false,
+    },
+  },
+  durationInFrames: 135,
+  fps: FPS,
+  compositionWidth: W,
+  compositionHeight: H,
+};

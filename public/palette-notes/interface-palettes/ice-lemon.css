@@ -1,0 +1,13 @@
+@charset "UTF-8";
+/* 冰白柠檬黄 */
+:root {
+  --色-冰白: #F0F1F6;
+  --色-灰蓝: #C2CADD;
+  --色-柠檬黄: #FDF4A5;
+  --色-正文深灰: #29313F; /* 模板文字辅助色 */
+  --palette-bg: var(--色-冰白);
+  --palette-ink: var(--色-正文深灰);
+  --palette-accent: var(--色-柠檬黄);
+  --palette-panel: var(--色-冰白);
+  --palette-edge: var(--色-灰蓝);
+}

@@ -1,0 +1,372 @@
+[
+ {
+  "media": "https://fonts.gstatic.com/s/afacad/v3/6NUX8FKMIQOGaw6agawK.woff2",
+  "key": "Afacad",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/Afacad.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/albertsans/v4/i7dOIFdwYjGaAMFtZd_QA1ZbYFc.woff2",
+  "key": "AlbertSans",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/AlbertSans.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/anton/v27/1Ptgg87LROyAm3Kz-C8.woff2",
+  "key": "Anton",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/Anton.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/antonio/v22/gNMEW3NwSYq_9WD3yHQiFQ.woff2",
+  "key": "Antonio",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/Antonio.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/antonsc/v1/4UaBrEBBsgltGn71syLhx6g.woff2",
+  "key": "AntonSC",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/AntonSC.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/archivo/v25/k3kPo8UDI-1M0wlSV9XAw6lQkqWY8Q82sLydOxI.woff2",
+  "key": "Archivo",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/Archivo.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/archivoblack/v23/HTxqL289NzCGg4MzN6KJ7eW6CYyF_g.woff2",
+  "key": "ArchivoBlack",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/ArchivoBlack.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/archivonarrow/v35/tss0ApVBdCYD5Q7hcxTE1ArZ0bbwiXw.woff2",
+  "key": "ArchivoNarrow",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/ArchivoNarrow.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/arimo/v36/P5sMzZCDf9_T_10ZxCE.woff2",
+  "key": "Arimo",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/Arimo.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/azeretmono/v21/3XFuErsiyJsY9O_Gepph-HHhZfk.woff2",
+  "key": "AzeretMono",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/AzeretMono.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/barlowcondensed/v13/HTx3L3I-JCGChYJ8VI-L6OO_au7B6xHT2g.woff2",
+  "key": "BarlowCondensed",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/BarlowCondensed.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/bebasneue/v16/JTUSjIg69CK48gW7PXoo9Wlhyw.woff2",
+  "key": "BebasNeue",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/BebasNeue.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/bigshoulders/v4/qFdR35CPh40oITJ69S3GFqy5-BQAcbz7z7beObrv_Nahg9U.woff2",
+  "key": "BigShoulders",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/BigShoulders.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/bitter/v42/rax8HiqOu8IVPmn7f4xp.woff2",
+  "key": "Bitter",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/Bitter.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/bricolagegrotesque/v9/3y9H6as8bTXq_nANBjzKo3IeZx8z6up5BeSl5jBNz_19PpbpMXuECpwUxJBOm_OJWiawA1Xp.woff2",
+  "key": "BricolageGrotesque",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/BricolageGrotesque.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/caveat/v23/Wnz6HAc5bAfYB2Q7ZjYY.woff2",
+  "key": "Caveat",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/Caveat.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/chakrapetch/v13/cIf6MapbsEk7TDLdtEz1BwkWn6pg.woff2",
+  "key": "ChakraPetch",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/ChakraPetch.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/dmmono/v16/aFTU7PB1QTsUX8KYthqQBA.woff2",
+  "key": "DMMono",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/DMMono.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/dmsans/v17/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K4.woff2",
+  "key": "DMSans",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/DMSans.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/dmserifdisplay/v17/-nFnOHM81r4j6k0gjAW3mujVU2B2G_Bx0g.woff2",
+  "key": "DMSerifDisplay",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/DMSerifDisplay.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/epilogue/v20/O4ZRFGj5hxF0EhjimlIksgg.woff2",
+  "key": "Epilogue",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/Epilogue.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/familjengrotesk/v11/Qw3GZR9ZHiDnImG6-NEMQ41wby8WbHoEjw.woff2",
+  "key": "FamiljenGrotesk",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/FamiljenGrotesk.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/figtree/v9/_Xms-HUzqDCFdgfMm4S9DQ.woff2",
+  "key": "Figtree",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/Figtree.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/fraunces/v38/6NUu8FyLNQOQZAnv9bYEvDiIdE9Ea92uemAk_WBq8U_9v0c2Wa0K7iN7hzFUPJH58nib14c7qv8.woff2",
+  "key": "Fraunces",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/Fraunces.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/fredoka/v17/X7n64b87HvSqjb_WIi2yDCRwoQ_k7367_DWu89U.woff2",
+  "key": "Fredoka",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/Fredoka.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/funneldisplay/v3/B50WF7FGv37QNVWgE0ga--4Pbb6dDYs.woff2",
+  "key": "FunnelDisplay",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/FunnelDisplay.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/gabarito/v9/QGYtz_0dZAGKJJ4t3HtoW4U.woff2",
+  "key": "Gabarito",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/Gabarito.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/geist/v5/gyByhwUxId8gMEwcGFU.woff2",
+  "key": "Geist",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/Geist.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/geistmono/v6/or3nQ6H-1_WfwkMZI_qYFrcdmg.woff2",
+  "key": "GeistMono",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/GeistMono.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/geologica/v5/oY1l8evIr7j9P3TN9YwNAdyjzUyDKkKdAGOJh1UlCDUIhAIdhCZOn1fLsig7jfvCCPHZckUWE1lE.woff2",
+  "key": "Geologica",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/Geologica.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/gloock/v8/Iurb6YFw84WUY4NJiBak.woff2",
+  "key": "Gloock",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/Gloock.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/golostext/v7/q5uCsoe9Lv5t7Meb31EcExN8hA.woff2",
+  "key": "GolosText",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/GolosText.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/hankengrotesk/v12/ieVn2YZDLWuGJpnzaiwFXS9tYtpd59A.woff2",
+  "key": "HankenGrotesk",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/HankenGrotesk.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/hubotsans/v5/pe0-MIiULYxOvxVLbVwhONyy6zb7yFM9V5G3ibfb-Vo.woff2",
+  "key": "HubotSans",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/HubotSans.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/ibmplexmono/v20/-F63fjptAgt5VM-kVkqdyU8n1i8q1w.woff2",
+  "key": "IBMPlexMono",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/IBMPlexMono.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxeKYY.woff2",
+  "key": "IBMPlexSans",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/IBMPlexSans.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/instrumentsans/v4/pxiTypc9vsFDm051Uf6KVwgkfoSxQ0GsQv8ToedPibnr0SZe1Q.woff2",
+  "key": "InstrumentSans",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/InstrumentSans.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/instrumentserif/v5/jizBRFtNs2ka5fXjeivQ4LroWlx-6zUTjg.woff2",
+  "key": "InstrumentSerif",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/InstrumentSerif.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+  "key": "Inter",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/Inter.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/intertight/v9/NGSwv5HMAFg6IuGlBNMjxLsH8ag.woff2",
+  "key": "InterTight",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/InterTight.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbV2o-flEEny0FZhsfKu5WU4xD7OwE.woff2",
+  "key": "JetBrainsMono",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/JetBrainsMono.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/jost/v20/92zatBhPNqw73oTd4g.woff2",
+  "key": "Jost",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/Jost.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/kalam/v18/YA9dr0Wd4kDdMthROCc.woff2",
+  "key": "Kalam",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/Kalam.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/lexend/v26/wlpwgwvFAVdoq2_v-6QU.woff2",
+  "key": "Lexend",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/Lexend.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/lexendexa/v35/UMBXrPdOoHOnxExyjdBeai3dAw.woff2",
+  "key": "LexendExa",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/LexendExa.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggexSg.woff2",
+  "key": "Manrope",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/Manrope.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/monasans/v4/o-0bIpQmx24alC5A4PNB6Ryti20_6n1iPHjc5a7duw.woff2",
+  "key": "MonaSans",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/MonaSans.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/montserrat/v31/JTUSjIg1_i6t8kCHKm459Wlhyw.woff2",
+  "key": "Montserrat",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/Montserrat.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/newsreader/v26/cY9VfjOCX1hbuyalUrK49dLac06G1ZGsZBtoBAbNJYQ.woff2",
+  "key": "Newsreader",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/Newsreader.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/nunito/v32/XRXV3I6Li01BKofINeaB.woff2",
+  "key": "Nunito",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/Nunito.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/onest/v11/gNMKW3F-SZuj7xmf-HY.woff2",
+  "key": "Onest",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/Onest.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/orbitron/v35/yMJRMIlzdpvBhQQL_Qq7dy0.woff2",
+  "key": "Orbitron",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/Orbitron.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/oswald/v57/TK3iWkUHHAIjg752GT8G.woff2",
+  "key": "Oswald",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/Oswald.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/outfit/v15/QGYvz_MVcBeNP4NJtEtq.woff2",
+  "key": "Outfit",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/Outfit.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/passionone/v20/PbynFmL8HhTPqbjUzux3JEuR9ls.woff2",
+  "key": "PassionOne",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/PassionOne.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFiD-vYSZviVYUb_rj3ij__anPXDTzYgA.woff2",
+  "key": "PlayfairDisplay",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/PlayfairDisplay.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko20yw.woff2",
+  "key": "PlusJakartaSans",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/PlusJakartaSans.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/redhatdisplay/v21/8vIQ7wUr0m80wwYf0QCXZzYzUoTg_T6h.woff2",
+  "key": "RedHatDisplay",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/RedHatDisplay.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/robotoflex/v31/NaNnepOXO_NexZs0b5QrzlOHb8wCikXpYqmZsWI-__OGbt8jZktqc2V3Zs0KvDLdBP8SBZtOs2IifRuUZQMsPJtUsR4DEK6cULNeUx9XgTnH37Ha_FIAp4Fm0PP1hw45DntW2x0wZGzhPmr1YNMYKYn9_1IQXGwJAiUJVUMdN5YUW4O8HtSoXjC1z3QSabshNFVe3e0O5j3ZjrZCu23Qd4G0EBysQNK-QKavMl1cKq3tHXtXi8mzLjaAcbaknQ.woff2",
+  "key": "RobotoFlex",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/RobotoFlex.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/rubik/v31/iJWKBXyIfDnIV7nBrXw.woff2",
+  "key": "Rubik",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/Rubik.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/saira/v23/memjYa2wxmKQyPMrZX79wwYZQMhsyuSLiIvS.woff2",
+  "key": "Saira",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/Saira.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/schibstedgrotesk/v7/Jqz55SSPQuCQF3t8uOwiUL-taUTtap9Gayo.woff2",
+  "key": "SchibstedGrotesk",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/SchibstedGrotesk.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/silkscreen/v6/m8JXjfVPf62XiF7kO-i9YLNlaw.woff2",
+  "key": "Silkscreen",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/Silkscreen.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/sora/v17/xMQbuFFYT72XzQUpDg.woff2",
+  "key": "Sora",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/Sora.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/sourceserif4/v15/vEFF2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6kDXr4.woff2",
+  "key": "SourceSerif4",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/SourceSerif4.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/spacegrotesk/v22/V8mDoQDjQSkFtoMM3T6r8E7mPbF4Cw.woff2",
+  "key": "SpaceGrotesk",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/SpaceGrotesk.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/spacemono/v17/i7dPIFZifjKcF5UAWdDRYEF8RQ.woff2",
+  "key": "SpaceMono",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/SpaceMono.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/syne/v24/8vIH7w4qzmVxm2BL9A.woff2",
+  "key": "Syne",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/Syne.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/tektur/v6/XoH62YHtS7q969kXCjzlV0aSkS_o8OacszucvA.woff2",
+  "key": "Tektur",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/Tektur.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/unbounded/v12/Yq6W-LOTXCb04q32xlpwu8Zf.woff2",
+  "key": "Unbounded",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/Unbounded.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/urbanist/v18/L0x-DF02iFML4hGCyMqlbS0.woff2",
+  "key": "Urbanist",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/Urbanist.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/vt323/v18/pxiKyp0ihIEF2isfFJU.woff2",
+  "key": "VT323",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/VT323.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/youngserif/v2/3qTpojO2nS2VtkB3KtkQZ1t93kY.woff2",
+  "key": "YoungSerif",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/YoungSerif.mjs"
+ },
+ {
+  "media": "https://fonts.gstatic.com/s/zenkakugothicnew/v19/gNMYW2drQpDw0GjzrVNFf_valaDBcznOojxoTA.woff2",
+  "key": "ZenKakuGothicNew",
+  "file": "runtime/node_modules/@remotion/google-fonts/dist/esm/ZenKakuGothicNew.mjs"
+ }
+]

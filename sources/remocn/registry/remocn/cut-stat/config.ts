@@ -1,0 +1,108 @@
+import {
+  type ComponentConfig,
+  FPS,
+  H,
+  sceneControls,
+  W,
+} from "@/lib/customizer-config";
+
+export const cutStatConfig: ComponentConfig = {
+  componentName: "CutStat",
+  importPath: "@/components/remocn/cut-stat",
+  controls: {
+    theme: {
+      type: "enum",
+      default: "dark",
+      variants: {
+        dark: {},
+        light: {},
+      },
+      description: "Theme",
+    },
+    prefix: {
+      type: "text-content",
+      default: "−",
+      description: "Prefix",
+    },
+    suffix: {
+      type: "text-content",
+      default: "%",
+      description: "Suffix",
+    },
+    label: {
+      type: "text-content",
+      default: "less time to a finished cut",
+      description: "Label",
+    },
+    caption: {
+      type: "text-content",
+      default: "vs. keyframing every scene by hand",
+      description: "Caption",
+    },
+    fromLabel: {
+      type: "text-content",
+      default: "Before",
+      description: "From label",
+    },
+    toLabel: {
+      type: "text-content",
+      default: "With remocn",
+      description: "To label",
+    },
+    value: {
+      type: "number",
+      default: 44,
+      min: 0,
+      max: 132,
+      step: 1,
+      description: "Value",
+      hiddenFromList: false,
+    },
+    decimals: {
+      type: "number",
+      default: 0,
+      min: 0,
+      max: 10,
+      step: 1,
+      description: "Decimals",
+      hiddenFromList: false,
+    },
+    fontWeight: {
+      type: "number",
+      default: 500,
+      min: 300,
+      max: 700,
+      step: 100,
+      description: "Weight",
+      hiddenFromList: false,
+    },
+    stagger: {
+      type: "number",
+      default: 3,
+      min: 0,
+      max: 12,
+      step: 1,
+      description: "Word stagger",
+      hiddenFromList: false,
+    },
+    accent: {
+      type: "color",
+      default: "#3B5BFD",
+      description: "Accent",
+    },
+    ...sceneControls({ font: "Instrument Sans", grain: true }),
+    speed: {
+      type: "number",
+      default: 1,
+      min: 0.25,
+      max: 4,
+      step: 0.25,
+      description: "Speed",
+      hiddenFromList: false,
+    },
+  },
+  durationInFrames: 115,
+  fps: FPS,
+  compositionWidth: W,
+  compositionHeight: H,
+};

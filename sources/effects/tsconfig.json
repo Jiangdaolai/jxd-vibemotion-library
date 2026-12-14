@@ -1,0 +1,30 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["DOM", "DOM.Iterable", "ES2022"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "jsx": "react-jsx",
+    "strict": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    // Explicit `.ts` specifiers, so a plain-data module (meta.ts, variants.generated.ts)
+    // can be imported by a Node gate as well as by the bundler. Node resolves no
+    // extensionless specifier; the alternative was a second, text-parsing reader.
+    "allowImportingTsExtensions": true,
+    // As strict as the project a brief tells you to create.
+    // `npx create-video@latest --blank` ships `noUnusedLocals: true`, this repo
+    // did not, and 36 of 96 components carried an unused import or an unused
+    // destructured field. They rendered fine — Remotion bundles with esbuild,
+    // which does not care — but `npx tsc` in the reader's own project failed
+    // with 44 errors, which is the first thing anyone following a brief runs.
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "types": ["vite/client"]
+  },
+  "include": ["src", "scripts", "remotion.config.ts", "vite.config.ts"]
+}

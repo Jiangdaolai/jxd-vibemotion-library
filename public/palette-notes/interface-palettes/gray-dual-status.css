@@ -1,0 +1,14 @@
+@charset "UTF-8";
+/* 浅灰双色状态 */
+:root {
+  --色-浅灰: #D0D0D0;
+  --色-纯白: #FFFFFF;
+  --色-荧光黄: #F4F800; /* 截图色块取样 */
+  --色-珊瑚红: #F5B5B6; /* 截图色块取样 */
+  --色-正文深灰: #242424; /* 模板文字辅助色 */
+  --palette-bg: var(--色-浅灰);
+  --palette-ink: var(--色-正文深灰);
+  --palette-accent: var(--色-荧光黄);
+  --palette-panel: var(--色-纯白);
+  --palette-edge: var(--色-浅灰);
+}

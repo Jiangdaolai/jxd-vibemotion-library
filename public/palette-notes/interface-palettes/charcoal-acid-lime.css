@@ -1,0 +1,13 @@
+@charset "UTF-8";
+/* 炭黑酸黄绿 */
+:root {
+  --色-炭黑: #0F0F0F;
+  --色-石墨灰: #282828;
+  --色-酸黄绿: #E1FD09;
+  --色-正文浅灰: #EFEFEF; /* 模板文字辅助色 */
+  --palette-bg: var(--色-炭黑);
+  --palette-ink: var(--色-正文浅灰);
+  --palette-accent: var(--色-酸黄绿);
+  --palette-panel: var(--色-石墨灰);
+  --palette-edge: var(--色-石墨灰);
+}

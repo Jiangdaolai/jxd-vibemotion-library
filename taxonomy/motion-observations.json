@@ -1,0 +1,12 @@
+{
+  "shotcraft-spotlight-hero-card": [
+    {"endFocus": "target", "stages": ["同一页有多张信息卡，光斑在不同位置游走寻找", "光圈收拢，锁定其中一张卡并侧向推近", "目标卡浮起、落稳，留出阅读时间"], "use": "在录屏、页面或仪表盘的多个区域中找出一项。原样片带轮廓光和尾部亮光。", "source": "template/src/aifl/live/SceneOpen.tsx"}
+  ],
+  "shotcraft-cursor-flyover": [
+    {"endFocus": "overview", "stages": ["从整页俯视多个信息区", "光标逐个巡查四角，相机跟着推近，每个落点都有点击涟漪", "在最后一个区域停留，作者样片随后拉回全景"], "use": "在录屏的不同角落比较选项。需要定格时，在目标停留段收尾。", "source": "demos/camera/cursor-flyover/CursorFlyover.tsx"}
+  ],
+  "shotcraft-scroll-brake-moves": [
+    {"endFocus": "target", "variation": "brake-reticle-lock", "stages": ["多行列表快速滚动寻找条目", "减速急停，四角准星合拢并锁定目标行", "所选行在中央定格，其他信息淡下去"], "use": "在表格、日志或纵向列表中找出一行。", "source": "demos/data/scroll-brake-moves/BrakeReticleLock.tsx"},
+    {"endFocus": "target", "variation": "changelog-scroll-brake", "stages": ["更新日志高速滚动", "长列表减速停在一行", "目标行抬起高亮，其他行退暗"], "use": "在长列表中突出一行，使用轻量描边。", "source": "demos/data/scroll-brake-moves/ChangelogScrollBrake.tsx"}
+  ]
+}

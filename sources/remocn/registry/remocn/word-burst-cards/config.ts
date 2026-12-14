@@ -1,0 +1,87 @@
+import {
+  type ComponentConfig,
+  FPS,
+  groundControl,
+  H,
+  sceneControls,
+  W,
+} from "@/lib/customizer-config";
+
+export const wordBurstCardsConfig: ComponentConfig = {
+  componentName: "WordBurstCards",
+  importPath: "@/components/remocn/word-burst-cards",
+  controls: {
+    theme: {
+      type: "enum",
+      default: "dark",
+      variants: {
+        dark: {},
+        light: {},
+      },
+      description: "Theme",
+    },
+    line: {
+      type: "text-content",
+      default: "Every screen you built, in motion",
+      description: "Line",
+    },
+    caption: {
+      type: "text-content",
+      default: "Launch films from your product",
+      description: "Caption",
+    },
+    stagger: {
+      type: "number",
+      default: 4,
+      min: 0,
+      max: 12,
+      step: 1,
+      description: "Word stagger",
+      hiddenFromList: false,
+    },
+    burstAt: {
+      type: "number",
+      default: 30,
+      min: 0,
+      max: 60,
+      step: 1,
+      description: "Burst at (frame)",
+      hiddenFromList: false,
+    },
+    reverse: {
+      type: "boolean",
+      default: false,
+      description: "Reverse",
+    },
+    showLogo: {
+      type: "boolean",
+      default: true,
+      description: "Show logo",
+    },
+    seed: {
+      type: "number",
+      default: 3,
+      min: 0,
+      max: 10,
+      step: 1,
+      description: "Seed",
+      hiddenFromList: false,
+    },
+    accent: { type: "color", default: undefined, description: "Accent" },
+    ground: groundControl(),
+    ...sceneControls({ font: "Hanken Grotesk" }),
+    speed: {
+      type: "number",
+      default: 1,
+      min: 0.25,
+      max: 4,
+      step: 0.25,
+      description: "Speed",
+      hiddenFromList: false,
+    },
+  },
+  durationInFrames: 126,
+  fps: FPS,
+  compositionWidth: W,
+  compositionHeight: H,
+};

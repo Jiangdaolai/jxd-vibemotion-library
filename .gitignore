@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+runtime/cache/
+runtime/local/
+runtime/atlas-local/
+runtime/retrieval/*/model.onnx
+.env*
+*.log
+*.sqlite3*
+*.part
+.DS_Store
+Thumbs.db

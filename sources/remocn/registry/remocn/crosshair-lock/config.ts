@@ -1,0 +1,88 @@
+import {
+  type ComponentConfig,
+  FPS,
+  H,
+  sceneControls,
+  W,
+} from "@/lib/customizer-config";
+
+export const crosshairLockConfig: ComponentConfig = {
+  componentName: "CrosshairLock",
+  importPath: "@/components/remocn/crosshair-lock",
+  controls: {
+    theme: {
+      type: "enum",
+      default: "dark",
+      variants: {
+        dark: {},
+        light: {},
+      },
+      description: "Theme",
+    },
+    label: {
+      type: "text-content",
+      default: "Peak",
+      description: "Label",
+    },
+    value: {
+      type: "text-content",
+      default: "2.4k/min",
+      description: "Value",
+    },
+    x: {
+      type: "number",
+      default: 0.7,
+      min: 0,
+      max: 2.1,
+      step: 0.01,
+      description: "X",
+      hiddenFromList: false,
+    },
+    y: {
+      type: "number",
+      default: 0.94,
+      min: 0,
+      max: 2.82,
+      step: 0.01,
+      description: "Y",
+      hiddenFromList: false,
+    },
+    fontWeight: {
+      type: "number",
+      default: 500,
+      min: 300,
+      max: 700,
+      step: 100,
+      description: "Weight",
+      hiddenFromList: false,
+    },
+    slide: {
+      type: "number",
+      default: 26,
+      min: 6,
+      max: 60,
+      step: 1,
+      description: "Glide (frames)",
+      hiddenFromList: false,
+    },
+    accent: {
+      type: "color",
+      default: "#3B5BFD",
+      description: "Accent",
+    },
+    ...sceneControls({ font: "Space Grotesk", grain: true }),
+    speed: {
+      type: "number",
+      default: 1,
+      min: 0.25,
+      max: 4,
+      step: 0.25,
+      description: "Speed",
+      hiddenFromList: false,
+    },
+  },
+  durationInFrames: 120,
+  fps: FPS,
+  compositionWidth: W,
+  compositionHeight: H,
+};

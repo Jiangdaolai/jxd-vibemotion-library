@@ -1,0 +1,88 @@
+import {
+  type ComponentConfig,
+  FPS,
+  H,
+  sceneControls,
+  W,
+} from "@/lib/customizer-config";
+
+export const hexFillConfig: ComponentConfig = {
+  componentName: "HexFill",
+  importPath: "@/components/remocn/hex-fill",
+  controls: {
+    theme: {
+      type: "enum",
+      default: "dark",
+      variants: {
+        dark: {},
+        light: {},
+      },
+      description: "Theme",
+    },
+    label: {
+      type: "text-content",
+      default: "of renders served from cache",
+      description: "Label",
+    },
+    unit: {
+      type: "text-content",
+      default: "%",
+      description: "Unit",
+    },
+    value: {
+      type: "number",
+      default: 86,
+      min: 0,
+      max: 258,
+      step: 1,
+      description: "Value",
+      hiddenFromList: false,
+    },
+    rings: {
+      type: "number",
+      default: 7,
+      min: 0,
+      max: 21,
+      step: 1,
+      description: "Rings",
+      hiddenFromList: false,
+    },
+    fontWeight: {
+      type: "number",
+      default: 300,
+      min: 200,
+      max: 800,
+      step: 100,
+      description: "Weight",
+      hiddenFromList: false,
+    },
+    fillLength: {
+      type: "number",
+      default: 70,
+      min: 10,
+      max: 120,
+      step: 1,
+      description: "Fill length (frames)",
+      hiddenFromList: false,
+    },
+    accent: {
+      type: "color",
+      default: "#3B5BFD",
+      description: "Accent",
+    },
+    ...sceneControls({ font: "Bricolage Grotesque", grain: true }),
+    speed: {
+      type: "number",
+      default: 1,
+      min: 0.25,
+      max: 4,
+      step: 0.25,
+      description: "Speed",
+      hiddenFromList: false,
+    },
+  },
+  durationInFrames: 140,
+  fps: FPS,
+  compositionWidth: W,
+  compositionHeight: H,
+};

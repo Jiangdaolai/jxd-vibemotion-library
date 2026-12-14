@@ -1,0 +1,4 @@
+{
+  "grid":{"name":"暗青网格","bg":"#0a1c1f","ink":"#f0f7ed","accent":"#83e2c0","edge":"#587672","panel":"#1f3436","radius":8,"shadow":"0 11px 30px #05100e88","font":"Microsoft YaHei, sans-serif","texture":"linear-gradient(#96c6b015 1px, transparent 1px),linear-gradient(90deg,#96c6b015 1px, transparent 1px)","textureSize":"28px 28px"},
+  "print":{"name":"朱砂印刷","bg":"#f0e6cd","ink":"#30281f","accent":"#b93f29","edge":"#514637","panel":"#fff4d9","radius":2,"shadow":"5px 6px 0 #50402260","font":"SimSun, serif","texture":"radial-gradient(#70573845 0.7px, transparent 1px)","textureSize":"5px 5px"}
+}

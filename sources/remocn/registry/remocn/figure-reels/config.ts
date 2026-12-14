@@ -1,0 +1,87 @@
+import {
+  type ComponentConfig,
+  FPS,
+  groundControl,
+  H,
+  sceneControls,
+  W,
+} from "@/lib/customizer-config";
+
+export const figureReelsConfig: ComponentConfig = {
+  componentName: "FigureReels",
+  importPath: "@/components/remocn/figure-reels",
+  controls: {
+    theme: {
+      type: "enum",
+      default: "dark",
+      variants: {
+        dark: {},
+        light: {},
+      },
+      description: "Theme",
+    },
+    prefix: {
+      type: "text-content",
+      default: "$",
+      description: "Prefix",
+    },
+    suffix: {
+      type: "text-content",
+      default: "M",
+      description: "Suffix",
+    },
+    label: {
+      type: "text-content",
+      default: "Announcing",
+      description: "Label",
+    },
+    from: {
+      type: "number",
+      default: 396,
+      min: 0,
+      max: 1188,
+      step: 1,
+      description: "From",
+      hiddenFromList: false,
+    },
+    to: {
+      type: "number",
+      default: 400,
+      min: 0,
+      max: 1200,
+      step: 1,
+      description: "To",
+      hiddenFromList: false,
+    },
+    fontWeight: {
+      type: "number",
+      default: 300,
+      min: 100,
+      max: 900,
+      step: 100,
+      description: "Weight",
+      hiddenFromList: false,
+    },
+    motionBlur: {
+      type: "boolean",
+      default: true,
+      description: "Motion blur",
+    },
+    accent: { type: "color", default: undefined, description: "Accent" },
+    ground: groundControl(),
+    ...sceneControls({ font: "Figtree" }),
+    speed: {
+      type: "number",
+      default: 1,
+      min: 0.25,
+      max: 4,
+      step: 0.25,
+      description: "Speed",
+      hiddenFromList: false,
+    },
+  },
+  durationInFrames: 150,
+  fps: FPS,
+  compositionWidth: W,
+  compositionHeight: H,
+};

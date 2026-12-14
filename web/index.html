@@ -1,0 +1,54 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light">
+<link rel="icon" href="/web/jiang-xiaodao-avatar.jpg"><title>江小道动效素材库</title>
+<link rel="stylesheet" href="/public/studio/palette-notes/interface-palettes/black-glass.css">
+<link rel="stylesheet" href="/web/site.css">
+<link rel="stylesheet" href="/web/versions.css">
+<script src="/web/atlas-study.js" defer></script>
+<script src="/web/card-previews.js" defer></script>
+<script src="/web/app.js" defer></script>
+<script src="/web/selection.js" defer></script>
+<script src="/web/import-form.js" defer></script></head>
+<body>
+<div class="shell"><aside><a class="brand" href="/" aria-label="江小道动效素材库首页"><img class="brand-avatar" src="/web/jiang-xiaodao-avatar.jpg" width="52" height="52" alt=""><span>江小道<small>动效素材库</small></span></a>
+<nav id="nav" aria-label="素材分类"></nav><button id="community" aria-label="放大助理微信二维码" aria-haspopup="dialog">
+  <img src="/web/assistant-wechat.png" width="443" height="435" alt="助理微信二维码">
+  <span><strong>江小道答疑社群199。</strong><small>添加助理微信进入。</small></span>
+</button></aside>
+<main><header>
+<div class="route">江小道动效素材库 <i>/</i> <b id="route">动效模板</b></div>
+<div class="actions"><button id="pick">&#25353;&#25551;&#36848;&#36873;&#22411;</button><button class="primary" id="import">＋ 导入素材</button></div></header>
+
+<section class="intro"><div><h1 id="title">动效模板</h1><p id="intro">按画面动作查找源码、试播并复制调用配置。</p></div><label class="search"><span aria-hidden="true"></span><input id="q" type="search" placeholder="搜索动效、用途或标签" aria-label="搜索素材"></label></section>
+
+<section class="hero" id="hero">
+<div class="hero-copy"><span class="hero-meta">精选模板 <i></i> 6 秒</span><h2>穿过账号墙，<br>锁定目标。</h2><button id="heroOpen">▶　播放账号墙</button></div>
+<figure class="hero-preview"><img src="/files/previews/thumbs/account-wall.jpg" alt="账号墙的目标卡与前后景构图"></figure>
+<div class="heroViews" id="heroViews"></div></section>
+
+<section class="browse">
+<div class="filterbar"><select id="group" aria-label="模板类型"></select><select id="cat" aria-label="素材分类"></select><select id="tag" aria-label="标签"></select><select id="status" aria-label="素材状态"></select><button id="reset">重置</button><label id="formatLabel">预览画幅 <select id="browseFormat" aria-label="预览画幅"><option value="native">原始画幅</option><option value="3:4">竖屏 3∶4</option></select></label><button id="togglePreviews" aria-pressed="false">暂停小窗播放</button><span id="count"></span></div>
+<div id="grid" class="grid" aria-live="polite"></div><button id="more" hidden>加载更多</button></section></main></div>
+
+<dialog id="wechat" aria-labelledby="wechatTitle">
+<div class="dhead"><h2 id="wechatTitle">江小道答疑社群199。</h2><button class="x" data-close aria-label="关闭二维码">×</button></div>
+<img width="443" height="435" src="/web/assistant-wechat.png" alt="助理微信二维码"><p>添加助理微信进入。</p></dialog>
+
+<dialog id="detail">
+<div class="dhead"><div><h2 id="dTitle"></h2></div><button class="x" data-close aria-label="关闭">×</button></div>
+<div class="detailbody"><section>
+<div id="switches" class="switches"></div>
+<div class="stage" id="area"></div>
+<div id="dDesc" class="description"></div>
+<div id="paletteActions"></div></section>
+<aside class="facts">
+<div class="tabbar"><button data-tab="use" class="on">调用</button><button data-tab="code">源码</button><button data-tab="ledger">选用记录</button></div>
+<div id="pane"></div></aside></div></dialog>
+
+<dialog id="selection" aria-labelledby="selectionTitle">
+<div class="dhead"><h2 id="selectionTitle">按描述选型</h2><button class="x" data-close aria-label="关闭选型">×</button></div>
+<div id="selectionBody"></div></dialog>
+
+<dialog id="form">
+<div class="dhead"><h2 id="formTitle"></h2><button class="x" data-close aria-label="关闭">×</button></div>
+<div id="formBody"></div></dialog>
+<div class="toast" id="toast" role="status"></div></body></html>

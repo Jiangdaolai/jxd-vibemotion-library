@@ -1,0 +1,12 @@
+@charset "UTF-8";
+/* 黑白透层 */
+:root {
+  --色-黑色: #080808;
+  --色-透白: #DADADB;
+  --色-亮绿: #47C86D;
+  --palette-bg: var(--色-黑色);
+  --palette-ink: var(--色-透白);
+  --palette-accent: var(--色-亮绿);
+  --palette-panel: var(--色-黑色);
+  --palette-edge: var(--色-透白);
+}

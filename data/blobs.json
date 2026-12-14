@@ -1,0 +1,12 @@
+{
+ "runtime/retrieval/multilingual-e5-small/model.onnx": {
+  "parts": [
+   "model.onnx.part00.gz",
+   "model.onnx.part01.gz",
+   "model.onnx.part02.gz",
+   "model.onnx.part03.gz"
+  ],
+  "sha256": "dd476dd0c2514e9b9be83aeb3853fac0763e0bdf4a71645407587d77c48a2d88",
+  "size": 118346824
+ }
+}

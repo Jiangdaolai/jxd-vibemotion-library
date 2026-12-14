@@ -1,0 +1,12 @@
+@charset "UTF-8";
+/* 墨绿酸绿 */
+:root {
+  --色-墨绿: #062320;
+  --色-银灰: #B4B9B4;
+  --色-酸绿: #58EB04;
+  --palette-bg: var(--色-墨绿);
+  --palette-ink: var(--色-银灰);
+  --palette-accent: var(--色-酸绿);
+  --palette-panel: var(--色-墨绿);
+  --palette-edge: var(--色-银灰);
+}

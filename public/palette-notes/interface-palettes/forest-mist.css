@@ -1,0 +1,12 @@
+@charset "UTF-8";
+/* 雾绿森林 */
+:root {
+  --色-雾绿: #DDE7DF;
+  --色-森林绿: #1B412D;
+  --色-亮绿: #30BD19;
+  --palette-bg: var(--色-雾绿);
+  --palette-ink: var(--色-森林绿);
+  --palette-accent: var(--色-亮绿);
+  --palette-panel: var(--色-雾绿);
+  --palette-edge: var(--色-森林绿);
+}

@@ -1,0 +1,88 @@
+import {
+  type ComponentConfig,
+  FPS,
+  H,
+  sceneControls,
+  W,
+} from "@/lib/customizer-config";
+
+export const compactStatConfig: ComponentConfig = {
+  componentName: "CompactStat",
+  importPath: "@/components/remocn/compact-stat",
+  controls: {
+    theme: {
+      type: "enum",
+      default: "dark",
+      variants: {
+        dark: {},
+        light: {},
+      },
+      description: "Theme",
+    },
+    prefix: {
+      type: "text-content",
+      default: "",
+      description: "Prefix",
+    },
+    label: {
+      type: "text-content",
+      default: "frames rendered with remocn",
+      description: "Label",
+    },
+    value: {
+      type: "number",
+      default: 1200000,
+      min: 0,
+      max: 3600000,
+      step: 1,
+      description: "Value",
+      hiddenFromList: false,
+    },
+    decimals: {
+      type: "number",
+      default: 1,
+      min: 0,
+      max: 10,
+      step: 1,
+      description: "Decimals",
+      hiddenFromList: false,
+    },
+    fontWeight: {
+      type: "number",
+      default: 500,
+      min: 300,
+      max: 700,
+      step: 100,
+      description: "Weight",
+      hiddenFromList: false,
+    },
+    stagger: {
+      type: "number",
+      default: 2,
+      min: 0,
+      max: 8,
+      step: 1,
+      description: "Digit stagger",
+      hiddenFromList: false,
+    },
+    accent: {
+      type: "color",
+      default: "#3B5BFD",
+      description: "Accent",
+    },
+    ...sceneControls({ font: "Hanken Grotesk", grain: true }),
+    speed: {
+      type: "number",
+      default: 1,
+      min: 0.25,
+      max: 4,
+      step: 0.25,
+      description: "Speed",
+      hiddenFromList: false,
+    },
+  },
+  durationInFrames: 130,
+  fps: FPS,
+  compositionWidth: W,
+  compositionHeight: H,
+};

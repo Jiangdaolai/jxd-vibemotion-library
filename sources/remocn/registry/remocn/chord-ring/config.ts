@@ -1,0 +1,90 @@
+import {
+  type ComponentConfig,
+  FPS,
+  H,
+  sceneControls,
+  W,
+} from "@/lib/customizer-config";
+
+export const chordRingConfig: ComponentConfig = {
+  componentName: "ChordRing",
+  importPath: "@/components/remocn/chord-ring",
+  lists: {
+    segments: {
+      default: [
+        "remocn",
+        "Kitebase",
+        "Lumen",
+        "Fernway",
+        "Quarry",
+        "Orbitly",
+        "Halcyon",
+        "Tessel",
+        "Northwind",
+      ],
+      description: "Segments",
+    },
+  },
+  controls: {
+    theme: {
+      type: "enum",
+      default: "dark",
+      variants: {
+        dark: {},
+        light: {},
+      },
+      description: "Theme",
+    },
+    caption: {
+      type: "text-content",
+      default: "Connects to everything",
+      description: "Caption",
+    },
+    brandIndex: {
+      type: "number",
+      default: 0,
+      min: 0,
+      max: 10,
+      step: 1,
+      description: "Brand index",
+      hiddenFromList: false,
+    },
+    stagger: {
+      type: "number",
+      default: 2.2,
+      min: 0,
+      max: 8,
+      step: 0.1,
+      description: "Chord stagger",
+      hiddenFromList: false,
+    },
+    thickness: {
+      type: "number",
+      default: 10,
+      min: 2,
+      max: 30,
+      step: 1,
+      description: "Ring thickness",
+      hiddenFromList: false,
+    },
+    accent: {
+      type: "color",
+      default: "#3B5BFD",
+      description: "Accent",
+    },
+    ...sceneControls({ font: "Instrument Sans", grain: true }),
+    speed: {
+      type: "number",
+      default: 1,
+      min: 0.25,
+      max: 4,
+      step: 0.25,
+      description: "Speed",
+      hiddenFromList: false,
+    },
+  },
+  durationInFrames: 165,
+  fps: FPS,
+  compositionWidth: W,
+  compositionHeight: H,
+};

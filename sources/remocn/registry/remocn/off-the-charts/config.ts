@@ -1,0 +1,93 @@
+import {
+  type ComponentConfig,
+  FPS,
+  H,
+  sceneControls,
+  W,
+} from "@/lib/customizer-config";
+
+export const offTheChartsConfig: ComponentConfig = {
+  componentName: "OffTheCharts",
+  importPath: "@/components/remocn/off-the-charts",
+  controls: {
+    theme: {
+      type: "enum",
+      default: "dark",
+      variants: {
+        dark: {},
+        light: {},
+      },
+      description: "Theme",
+    },
+    unit: {
+      type: "text-content",
+      default: "%",
+      description: "Unit",
+    },
+    targetLabel: {
+      type: "text-content",
+      default: "Target",
+      description: "Target label",
+    },
+    caption: {
+      type: "text-content",
+      default: "of the Q4 target",
+      description: "Caption",
+    },
+    target: {
+      type: "number",
+      default: 100,
+      min: 0,
+      max: 300,
+      step: 1,
+      description: "Target",
+      hiddenFromList: false,
+    },
+    max: {
+      type: "number",
+      default: 150,
+      min: 0,
+      max: 450,
+      step: 1,
+      description: "Max",
+      hiddenFromList: false,
+    },
+    push: {
+      type: "number",
+      default: 26,
+      min: 6,
+      max: 60,
+      step: 1,
+      description: "Push (frames)",
+      hiddenFromList: false,
+    },
+    radius: {
+      type: "number",
+      default: 4,
+      min: 0,
+      max: 24,
+      step: 1,
+      description: "Bar radius",
+      hiddenFromList: false,
+    },
+    accent: {
+      type: "color",
+      default: "#3B5BFD",
+      description: "Accent",
+    },
+    ...sceneControls({ font: "Bricolage Grotesque", grain: true }),
+    speed: {
+      type: "number",
+      default: 1,
+      min: 0.25,
+      max: 4,
+      step: 0.25,
+      description: "Speed",
+      hiddenFromList: false,
+    },
+  },
+  durationInFrames: 140,
+  fps: FPS,
+  compositionWidth: W,
+  compositionHeight: H,
+};

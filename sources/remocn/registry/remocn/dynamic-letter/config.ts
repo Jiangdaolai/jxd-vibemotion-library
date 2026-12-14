@@ -1,0 +1,95 @@
+import {
+  type ComponentConfig,
+  FPS,
+  H,
+  sceneControls,
+  W,
+} from "@/lib/customizer-config";
+
+export const dynamicLetterConfig: ComponentConfig = {
+  componentName: "DynamicLetter",
+  importPath: "@/components/remocn/dynamic-letter",
+  lists: {
+    variants: {
+      default: [
+        "solid",
+        "outline",
+        "stripes",
+        "slice",
+        "stencil",
+        "dots",
+        "counter",
+      ],
+      description: "Treatments",
+    },
+  },
+  controls: {
+    theme: {
+      type: "enum",
+      default: "dark",
+      variants: {
+        dark: {},
+        light: {},
+      },
+      description: "Theme",
+    },
+    text: {
+      type: "text-content",
+      default: "emocn",
+      description: "Text",
+    },
+    final: {
+      type: "enum",
+      default: "overflow",
+      variants: {
+        solid: {},
+        outline: {},
+        stripes: {},
+        slice: {},
+        stencil: {},
+        dots: {},
+        overflow: {},
+        counter: {},
+        shadow: {},
+      },
+      description: "Final",
+    },
+    beat: {
+      type: "number",
+      default: 8,
+      min: 0,
+      max: 24,
+      step: 1,
+      description: "Beat",
+      hiddenFromList: false,
+    },
+    minBeat: {
+      type: "number",
+      default: 5,
+      min: 1,
+      max: 24,
+      step: 1,
+      description: "Shortest beat (frames)",
+      hiddenFromList: false,
+    },
+    accent: {
+      type: "color",
+      default: "#3B5BFD",
+      description: "Accent",
+    },
+    ...sceneControls({ grain: true }),
+    speed: {
+      type: "number",
+      default: 1,
+      min: 0.25,
+      max: 4,
+      step: 0.25,
+      description: "Speed",
+      hiddenFromList: false,
+    },
+  },
+  durationInFrames: 110,
+  fps: FPS,
+  compositionWidth: W,
+  compositionHeight: H,
+};

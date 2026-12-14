@@ -1,0 +1,12 @@
+@charset "UTF-8";
+/* 暖白焦橙 */
+:root {
+  --色-暖白: #FFF8F2;
+  --色-黑色: #190300;
+  --色-焦橙: #FB5E0D;
+  --palette-bg: var(--色-暖白);
+  --palette-ink: var(--色-黑色);
+  --palette-accent: var(--色-焦橙);
+  --palette-panel: var(--色-暖白);
+  --palette-edge: var(--色-黑色);
+}

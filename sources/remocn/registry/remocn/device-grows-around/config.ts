@@ -1,0 +1,106 @@
+import {
+  type ComponentConfig,
+  FPS,
+  groundControl,
+  H,
+  sceneControls,
+  W,
+} from "@/lib/customizer-config";
+
+export const deviceGrowsAroundConfig: ComponentConfig = {
+  componentName: "DeviceGrowsAround",
+  importPath: "@/components/remocn/device-grows-around",
+  controls: {
+    theme: {
+      type: "enum",
+      default: "dark",
+      variants: {
+        dark: {},
+        light: {},
+      },
+      description: "Theme",
+    },
+    name: {
+      type: "text-content",
+      default: "Launch Film",
+      description: "Name",
+    },
+    badge: {
+      type: "text-content",
+      default: "v2",
+      description: "Badge",
+    },
+    subtitle: {
+      type: "text-content",
+      default: "Remocn Studio export",
+      description: "Subtitle",
+    },
+    delta: {
+      type: "text-content",
+      default: "6,904 (16.7%) today",
+      description: "Delta",
+    },
+    unit: {
+      type: "text-content",
+      default: "views",
+      description: "Unit",
+    },
+    liveLabel: {
+      type: "text-content",
+      default: "Live",
+      description: "Live label",
+    },
+    listTitle: {
+      type: "text-content",
+      default: "Top sources",
+      description: "List title",
+    },
+    metric: {
+      type: "number",
+      default: 48213,
+      min: 0,
+      max: 144639,
+      step: 1,
+      description: "Metric",
+      hiddenFromList: false,
+    },
+    total: {
+      type: "number",
+      default: 1284507,
+      min: 0,
+      max: 3853521,
+      step: 1,
+      description: "Total",
+      hiddenFromList: false,
+    },
+    gain: {
+      type: "number",
+      default: 412880,
+      min: 0,
+      max: 1238640,
+      step: 1,
+      description: "Gain",
+      hiddenFromList: false,
+    },
+    accent: {
+      type: "color",
+      default: "#3B5BFD",
+      description: "Accent",
+    },
+    ground: groundControl(),
+    ...sceneControls({ font: "Sora", grain: true }),
+    speed: {
+      type: "number",
+      default: 1,
+      min: 0.25,
+      max: 4,
+      step: 0.25,
+      description: "Speed",
+      hiddenFromList: false,
+    },
+  },
+  durationInFrames: 186,
+  fps: FPS,
+  compositionWidth: W,
+  compositionHeight: H,
+};

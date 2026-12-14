@@ -1,0 +1,12 @@
+@charset "UTF-8";
+/* 深蓝灰亮橙 */
+:root {
+  --色-深蓝灰: #263844;
+  --色-冷灰: #A0A1A3;
+  --色-亮橙: #F2743A;
+  --palette-bg: var(--色-深蓝灰);
+  --palette-ink: var(--色-冷灰);
+  --palette-accent: var(--色-亮橙);
+  --palette-panel: var(--色-深蓝灰);
+  --palette-edge: var(--色-冷灰);
+}

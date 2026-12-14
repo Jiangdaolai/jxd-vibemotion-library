@@ -1,0 +1,75 @@
+import {
+  type ComponentConfig,
+  FPS,
+  H,
+  sceneControls,
+  W,
+} from "@/lib/customizer-config";
+
+export const enhanceCountConfig: ComponentConfig = {
+  componentName: "EnhanceCount",
+  importPath: "@/components/remocn/enhance-count",
+  controls: {
+    theme: {
+      type: "enum",
+      default: "dark",
+      variants: {
+        dark: {},
+        light: {},
+      },
+      description: "Theme",
+    },
+    text: {
+      type: "text-content",
+      default: "Draft it fast.\nFinish it sharp.",
+      description: "Text",
+    },
+    highlight: {
+      type: "text-content",
+      default: "sharp.",
+      description: "Highlight",
+    },
+    fontWeight: {
+      type: "number",
+      default: 440,
+      min: 100,
+      max: 900,
+      step: 10,
+      description: "Final weight",
+      hiddenFromList: false,
+    },
+    draftWeight: {
+      type: "number",
+      default: 100,
+      min: 100,
+      max: 900,
+      step: 10,
+      description: "Draft weight",
+      hiddenFromList: false,
+    },
+    span: {
+      type: "number",
+      default: 34,
+      min: 0,
+      max: 90,
+      step: 1,
+      description: "Sweep (frames)",
+      hiddenFromList: false,
+    },
+    accent: { type: "color", default: undefined, description: "Accent" },
+    ...sceneControls({ font: "Inter Tight" }),
+    speed: {
+      type: "number",
+      default: 1,
+      min: 0.25,
+      max: 4,
+      step: 0.25,
+      description: "Speed",
+      hiddenFromList: false,
+    },
+  },
+  durationInFrames: 120,
+  fps: FPS,
+  compositionWidth: W,
+  compositionHeight: H,
+};

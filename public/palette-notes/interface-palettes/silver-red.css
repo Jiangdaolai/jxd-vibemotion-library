@@ -1,0 +1,13 @@
+@charset "UTF-8";
+/* 冷银正红 */
+:root {
+  --色-冷白: #EBECEE;
+  --色-银灰: #BCBBBF;
+  --色-正红: #D71019;
+  --色-正文深灰: #252527; /* 模板文字辅助色 */
+  --palette-bg: var(--色-冷白);
+  --palette-ink: var(--色-正文深灰);
+  --palette-accent: var(--色-正红);
+  --palette-panel: var(--色-冷白);
+  --palette-edge: var(--色-银灰);
+}

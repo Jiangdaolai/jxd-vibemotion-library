@@ -1,0 +1,54 @@
+
+[data-template] [data-role=orbit-portrait]{left:32%!important;top:10%!important;width:36%!important;height:70%!important}
+[data-template] [data-role=orbit-title]{left:25%!important;top:4%!important;width:50%!important}
+[data-template] [data-role=orbit-card]{zoom:.77}
+[data-template] [data-role=industry-wall]{width:1980px!important;height:1140px!important;inset:auto!important;left:50%!important;top:44%!important;translate:-50% -50%;zoom:.73}
+[data-template] [data-role=industry-host]{right:3%!important;bottom:5%!important;width:17%!important;height:auto!important;aspect-ratio:1}
+[data-template] [data-role=relation-lines]{width:100%!important;height:auto!important;top:12%!important}
+[data-template] [data-role=relation-nodes]{left:8%!important;right:8%!important;top:36%!important;zoom:.84}
+[data-template] [data-role=relation-value]{left:25%!important;top:67%!important}
+[data-template] [data-role=document]{left:6%!important;top:9%!important;width:76%!important;height:73%!important}
+[data-template] [data-role=document-mark]{left:10%!important;top:42%!important;width:57%!important}
+[data-template] [data-role=document-metric]{right:4%!important;top:32%!important}
+[data-template] [data-role=evidence-host]{right:5%!important;bottom:16%!important}
+[data-layout=portrait] [data-role=orbit-portrait]{left:27%!important;top:18%!important;width:46%!important;height:52%!important}
+[data-layout=portrait] [data-role=orbit-card]{zoom:.8}
+[data-layout=portrait] [data-role=orbit-card][data-slot="0"],[data-layout=portrait] [data-role=orbit-card][data-slot="4"]{top:16%!important}
+[data-layout=portrait] [data-role=orbit-card][data-slot="1"],[data-layout=portrait] [data-role=orbit-card][data-slot="5"]{top:33%!important}
+[data-layout=portrait] [data-role=orbit-card][data-slot="2"],[data-layout=portrait] [data-role=orbit-card][data-slot="6"]{top:50%!important}
+[data-layout=portrait] [data-role=orbit-card][data-slot="3"],[data-layout=portrait] [data-role=orbit-card][data-slot="7"]{top:68%!important}
+[data-layout=portrait] [data-role=orbit-card]:is([data-slot="0"],[data-slot="1"],[data-slot="2"],[data-slot="3"]){left:3%!important}
+[data-layout=portrait] [data-role=orbit-card]:is([data-slot="4"],[data-slot="5"],[data-slot="6"],[data-slot="7"]){right:3%!important}
+[data-layout=portrait] [data-role=industry-wall]{zoom:.55;top:47%!important}
+[data-layout=portrait] [data-role=industry-host]{bottom:14%!important;width:22%!important}
+[data-layout=portrait] [data-role=relation-lines]{top:27%!important}
+[data-layout=portrait] [data-role=relation-nodes]{top:43%!important;zoom:.71;left:5%!important;right:5%!important}
+[data-layout=portrait] [data-role=relation-value]{top:67%!important;left:16%!important}
+[data-layout=portrait] [data-role=document]{top:13%!important;left:5%!important;width:89%!important;height:55%!important}
+[data-layout=portrait] [data-role=document-mark]{top:37%!important;left:12%!important;width:73%!important}
+[data-layout=portrait] [data-role=document-metric]{right:8%!important;top:57%!important;zoom:.9}
+[data-layout=portrait] [data-role=evidence-host]{right:6%!important;bottom:24%!important}
+[data-template=UiAeNeonPathReplicaV3] [style*="top: 1660px"]{top:1550px!important}
+
+[data-template] [data-replica-fill]::before{content:'';position:absolute;inset:0 -300%;background:var(--plate-paint);pointer-events:none}
+[data-template=OfficialWordCascade] [data-role=official-stage]>div:nth-child(2){min-height:0!important;flex:1}
+[data-template=OfficialAudiogramCard] [data-role=official-stage]>div:nth-child(2){height:33%!important}
+[data-template=OfficialMusicVisualizer] [data-role=official-stage]>div:nth-child(2){height:auto!important;width:42%!important;aspect-ratio:1;flex-shrink:0;margin:3% auto 0!important}
+[data-template=OfficialMusicVisualizer] [data-role=official-stage]>div:nth-child(3){margin-top:3%!important}
+[data-template=OfficialMusicVisualizer] [data-role=official-stage]>div:last-child{min-height:13%;height:auto!important;flex:1}
+[data-layout=landscape][data-template=OfficialMusicVisualizer] [data-role=official-stage]{display:grid!important;grid-template-columns:1fr 1fr;column-gap:8%;align-content:center}
+[data-layout=landscape][data-template=OfficialMusicVisualizer] [data-role=official-stage]>div:nth-child(2){grid-column:1;grid-row:1 / 5;width:90%!important}
+[data-layout=landscape][data-template=OfficialMusicVisualizer] [data-role=official-stage]>div:nth-child(n+3){grid-column:2}
+[data-layout=landscape][data-template=OfficialMusicVisualizer] [data-role=official-stage]>div:last-child{height:180px!important}
+[data-layout=landscape][data-template=OfficialMilestoneStream] [data-role=official-stage]>div:last-child{display:grid;grid-template-columns:1fr 1fr;align-content:start;gap:18px}
+[data-layout=landscape][data-template=OfficialMilestoneStream] [data-role=official-stage]>div:last-child>div{position:relative!important;top:auto!important;left:auto!important;right:auto!important}
+[data-layout=portrait][data-template=OfficialMilestoneStream] [data-role=official-stage]>div:last-child>div{zoom:.86}
+[data-template=OfficialPromptStory] [data-role=official-stage]>div:nth-child(3){flex:1;height:auto!important;min-height:220px}
+[data-template=OfficialOverlaySticker] [style*="height: 1330px"]{height:68%!important}
+[data-layout=landscape][data-template=OfficialDeviceShowcase] [data-role=official-stage]>div{margin-top:18px!important}
+[data-layout=landscape][data-template=OfficialDeviceShowcase] [data-role=official-stage]{display:grid!important;grid-template-columns:41% 59%;grid-template-rows:1fr auto auto 1fr}
+[data-layout=landscape][data-template=OfficialDeviceShowcase] [data-role=official-stage]>div:first-child{grid-area:2/1}
+[data-layout=landscape][data-template=OfficialDeviceShowcase] [data-role=official-stage]>div:nth-child(2){grid-area:3/1}
+[data-layout=landscape][data-template=OfficialDeviceShowcase] [data-role=official-stage]>div:last-child{grid-area:1/2/5/3;height:100%!important;margin:0!important}
+[data-layout=landscape][data-template=OfficialDeviceShowcase] [data-role=official-stage]>div:last-child>div{zoom:.78}
+[data-template=OfficialCaptionFocus] span[aria-hidden]{-webkit-text-stroke:0}

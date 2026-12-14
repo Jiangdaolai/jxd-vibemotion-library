@@ -1,0 +1,514 @@
+public/font-files/03f409efd3d7d46a2b36dc71.woff2
+Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
+
+public/font-files/03f68214b883ae8ce4bbe85c.woff2
+Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
+
+public/font-files/04f5d4cf5133f1aed3836874.woff2
+Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
+
+public/font-files/0d227eeecaa6f8cffeac0409.woff2
+Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)
+
+public/font-files/0d3a5b90757f26ecb31554cb.woff2
+Copyright 2022 The Zen Project Authors (https://github.com/googlefonts/zen-kakugothic)
+
+public/font-files/0d985700e8380551dfce996b.woff2
+Copyright 2022 The Instrument Serif Project Authors (https://github.com/Instrument/instrument-serif)
+
+public/font-files/14193fee8c5af7a35de6123f.woff2
+Copyright 2018 The Chakra Petch Project Authors (https://github.com/m4rc1e/Chakra-Petch.git)
+
+public/font-files/15711391170917189b6c1867.woff2
+Copyright 2019 The Manrope Project Authors (https://github.com/googlefonts/manrope)
+
+public/font-files/1662a388f9e0c36cc79b6351.woff2
+Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font.git)
+
+public/font-files/1ab3bc20ddc7714090b5be5c.woff2
+Copyright 2022 The Mona Sans Project Authors (https://github.com/github/mona-sans), with Reserved Font Name "Mona"
+
+public/font-files/1e8edb2fc100b7f74bc3269a.woff2
+Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)
+
+public/font-files/2120d32cc63854bdb5730d1d.woff2
+Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
+
+public/font-files/270f405a6a58f47c5bef2a52.woff2
+Copyright 2019 The Manrope Project Authors (https://github.com/googlefonts/manrope)
+
+public/font-files/291d51f3dff695bacb5e3dd1.woff2
+Copyright (c) 2014 Indian Type Foundry (info@indiantypefoundry.com)
+
+public/font-files/37479ee61710619a250670c4.woff2
+Copyright 2020 The DM Mono Project Authors (https://www.github.com/googlefonts/dm-mono)
+
+public/font-files/399402147cb591bb8c659f32.woff2
+Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)
+
+public/font-files/3bfe4586eb9a33ecd5eacd05.woff2
+Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts)
+
+public/font-files/43f892b6b3837e5503fbad7f.woff2
+Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)
+
+public/font-files/4443c9806595aa3463a87cf0.woff2
+Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)
+
+public/font-files/4454800a0e422d6afc83f17f.woff2
+Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font.git)
+
+public/font-files/4c2d4a14f23a8ed5085793ff.woff2
+Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)
+
+public/font-files/4ec822e4ec0e5a7434adc1f0.woff2
+Copyright 2020 The Newsreader Project Authors (http://github.com/productiontype/Newsreader)
+
+public/font-files/578987a7bc0d9469d06ac750.woff2
+Copyright 2011 The Bitter Project Authors (https://github.com/solmatas/BitterPro)
+
+public/font-files/596fae03c45b70313dc0dd99.woff2
+Copyright 2022 The Bricolage Grotesque Project Authors (https://github.com/ateliertriay/bricolage)
+
+public/font-files/651c5f95fc9c7f611278b5e5.woff2
+Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
+
+public/font-files/6cbde11407fde6bf0ea2e501.woff2
+Copyright 2020 The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo)
+
+public/font-files/6d0a674525fee3ddd7699903.woff2
+Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)
+
+public/font-files/6de0cc5b7f3440d10d43e1d0.woff2
+Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)
+
+public/font-files/72d0fd1edb1edf2dbdce6c97.woff2
+Copyright 2018 The Chakra Petch Project Authors (https://github.com/m4rc1e/Chakra-Petch.git)
+
+public/font-files/74080d19693993190cfa8bd5.woff2
+Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
+
+public/font-files/7640c8e2f44cef689802f9d8.woff2
+Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font.git)
+
+public/font-files/78b98ce557daee135615ae02.woff2
+Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font.git)
+
+public/font-files/7cd73d03816737d7c18c3fe4.woff2
+Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
+
+public/font-files/811d445e001306ba723b3796.woff2
+Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
+
+public/font-files/82089dc0fd812a22b678cff4.woff2
+Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font.git)
+
+public/font-files/85a47c7dcfcf4c5a4133b675.woff2
+Copyright 2019 The Manrope Project Authors (https://github.com/googlefonts/manrope)
+
+public/font-files/880a00f9760a26f4e8bce0e1.woff2
+Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)
+
+public/font-files/8b9fe9ac0c96746a9803a866.woff2
+Copyright 2019 The Manrope Project Authors (https://github.com/googlefonts/manrope)
+
+public/font-files/8fb97d01f62fe736c69544d1.woff2
+Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
+
+public/font-files/945240e9ccd3a5cc7187e1d2.woff2
+Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font.git)
+
+public/font-files/9467dcccf09fb5b8675e54f8.woff2
+Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font.git)
+
+public/font-files/95b9ea830580b57efca1e8c3.woff2
+Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)
+
+public/font-files/9a3e60b3750a10c7be8cc6f8.woff2
+Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font.git)
+
+public/font-files/9cc641b38def29d8025f6ba9.woff2
+Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
+
+public/font-files/9dd8813def164cf12e0eeba7.woff2
+Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
+
+public/font-files/a50b218eceed33607e8a510f.woff2
+Copyright 2017 The Playfair Display Project Authors (https://github.com/clauseggers/Playfair-Display), with Reserved Font Name "Playfair Display".
+
+public/font-files/a9d11b3ffe7aa5371e2b2deb.woff2
+Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)
+
+public/font-files/ab4216bb04c84f81662462a7.woff2
+Copyright 2019 IBM Corp. All rights reserved.
+
+public/font-files/ab91355b69c1ca1fb4e99d91.woff2
+Copyright 2020 The Saira Project Authors (https://github.com/Omnibus-Type/Saira)
+
+public/font-files/ae415aabe9ea82221f679665.woff2
+Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)
+
+public/font-files/af0635cc9f3960f0c2a38f22.woff2
+Copyright 2020 The Fraunces Project Authors (github.com/undercasetype/Fraunces)
+
+public/font-files/anton-outline.ttf
+Copyright 2020 The Anton Project Authors (https://github.com/googlefonts/AntonFont.git)
+
+public/font-files/baf9a106c6363383ebaa48ae.woff2
+Copyright 2020 The Newsreader Project Authors (http://github.com/productiontype/Newsreader)
+
+public/font-files/c1d7a4983d41958ba72345f2.woff2
+Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font.git)
+
+public/font-files/c4a233e907467437ef2a8840.woff2
+Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font.git)
+
+public/font-files/ca01630a7764b435a1f6ad41.woff2
+Copyright 2019 The Manrope Project Authors (https://github.com/googlefonts/manrope)
+
+public/font-files/cb87a644b18b6c63c08f56b8.woff2
+Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)
+
+public/font-files/cf4258e222041c2917d459be.woff2
+Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font.git)
+
+public/font-files/d3b39cb0e151f610d083e9d7.woff2
+Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)
+
+public/font-files/d5b4802c9954ada185becd7c.woff2
+Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)
+
+public/font-files/dbc85b0dfbaaa3152a6b1a95.woff2
+Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)
+
+public/font-files/eb889034c0832c073a5f15c0.woff2
+Copyright 2017 IBM Corp. All rights reserved.
+
+public/font-files/f07c8e2513c225ff3eb3462f.woff2
+Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)
+
+public/font-files/f6a3ba7f2b21adb251c077df.woff2
+Copyright 2017 The Roboto Flex Project Authors (https://github.com/TypeNetwork/Roboto-Flex)
+
+public/font-files/fbcfecded708dc87730d271f.woff2
+Copyright 2020 The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo)
+
+public/font-files/fdb19320c0ecde519ff547d2.woff2
+Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)
+
+public/font-files/inter-outline.ttf
+Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)
+
+public/fonts/Afacad.woff2
+Copyright 2023 The Afacad Project Authors (https://github.com/Dicotype/Afacad)
+
+public/fonts/AlbertSans.woff2
+Copyright 2021 The Albert Sans Project Authors (https://github.com/usted/Albert-Sans)
+
+public/fonts/Anton.woff2
+Copyright 2020 The Anton Project Authors (https://github.com/googlefonts/AntonFont.git)
+
+public/fonts/Antonio.woff2
+Copyright 2013 The Antonio Project Authors (https://github.com/googlefonts/antonioFont)
+
+public/fonts/AntonSC.woff2
+Copyright 2020 The Anton Project Authors (https://github.com/googlefonts/AntonFont.git)
+
+public/fonts/Archivo.woff2
+Copyright 2020 The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo)
+
+public/fonts/ArchivoBlack.woff2
+Copyright 2017 The Archivo Black Project Authors (https://github.com/Omnibus-Type/ArchivoBlack)
+
+public/fonts/ArchivoNarrow.woff2
+Copyright 2019 The Archivo Narrow Project Authors (https://github.com/Omnibus-Type/ArchivoNarrow)
+
+public/fonts/Arimo.woff2
+Copyright 2020 The Arimo Project Authors (https://github.com/googlefonts/arimo)
+
+public/fonts/AzeretMono.woff2
+Copyright 2021 The Azeret Project Authors (https://github.com/displaay/azeret)
+
+public/fonts/BarlowCondensed.woff2
+Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)
+
+public/fonts/BebasNeue.woff2
+Copyright 2019 The Bebas Neue Project Authors (https://github.com/dharmatype/Bebas-Neue)
+
+public/fonts/BigShoulders.woff2
+Copyright 2019 The Big Shoulders Project Authors (https://github.com/xotypeco/big_shoulders)
+
+public/fonts/Bitter.woff2
+Copyright 2011 The Bitter Project Authors (https://github.com/solmatas/BitterPro)
+
+public/fonts/BricolageGrotesque.woff2
+Copyright 2022 The Bricolage Grotesque Project Authors (https://github.com/ateliertriay/bricolage)
+
+public/fonts/Caveat.woff2
+Copyright 2014 The Caveat Project Authors (https://github.com/googlefonts/caveat)
+
+public/fonts/ChakraPetch.woff2
+Copyright 2018 The Chakra Petch Project Authors (https://github.com/m4rc1e/Chakra-Petch.git)
+
+public/fonts/DMMono.woff2
+Copyright 2020 The DM Mono Project Authors (https://www.github.com/googlefonts/dm-mono)
+
+public/fonts/DMSans.woff2
+Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts)
+
+public/fonts/DMSerifDisplay.woff2
+Copyright 2014 - 2017 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'. Copyright 2019 Google LLC.
+
+public/fonts/Epilogue.woff2
+Copyright 2020 The Epilogue Project Authors (https://github.com/Etcetera-Type-Co/Epilogue)
+
+public/fonts/FamiljenGrotesk.woff2
+Copyright 2021 The Familjen Grotesk Project Authors (https://github.com/Familjen-Sthlm/Familjen-Grotesk)
+
+public/fonts/Figtree.woff2
+Copyright 2022 The Figtree Project Authors (https://github.com/erikdkennedy/figtree)
+
+public/fonts/Fraunces.woff2
+Copyright 2020 The Fraunces Project Authors (github.com/undercasetype/Fraunces)
+
+public/fonts/Fredoka.woff2
+Copyright 2016 The Fredoka Project Authors (https://github.com/hafontia/Fredoka-One)
+
+public/fonts/FunnelDisplay.woff2
+Copyright 2023 The Funnel Project Authors (https://github.com/Dicotype/Funnel)
+
+public/fonts/Gabarito.woff2
+Copyright 2023 The Gabarito Project Authors (https://github.com/naipefoundry/gabarito)
+
+public/fonts/Geist.woff2
+Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font)
+
+public/fonts/GeistMono.woff2
+Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font.git)
+
+public/fonts/Geologica.woff2
+Copyright 2020 The Geologica Project Authors (https://github.com/googlefonts/geologica)
+
+public/fonts/Gloock.woff2
+Copyright 2022 The Gloock Project Authors (https://github.com/duartp/gloock)
+
+public/fonts/GolosText.woff2
+Copyright 2019 The Golos Text Project Authors (https://github.com/googlefonts/golos-text)
+
+public/fonts/HankenGrotesk.woff2
+Copyright 2021 The Hanken Grotesk Project Authors (https://github.com/marcologous/hanken-grotesk)
+
+public/fonts/HubotSans.woff2
+Copyright 2021 The Hubot Sans Project Authors (https://github.com/github/hubot-sans), with Reserved Font Name "Hubot"
+
+public/fonts/IBMPlexMono.woff2
+Copyright 2017 IBM Corp. All rights reserved.
+
+public/fonts/IBMPlexSans.woff2
+Copyright 2019 IBM Corp. All rights reserved.
+
+public/fonts/InstrumentSans.woff2
+Copyright 2022 The Instrument Sans Project Authors (https://github.com/Instrument/instrument-sans)
+
+public/fonts/InstrumentSerif.woff2
+Copyright 2022 The Instrument Serif Project Authors (https://github.com/Instrument/instrument-serif)
+
+public/fonts/Inter.woff2
+Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)
+
+public/fonts/InterTight.woff2
+Copyright 2022 The Inter Project Authors (https://github.com/rsms/inter-tight)
+
+public/fonts/JetBrainsMono.woff2
+Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
+
+public/fonts/Jost.woff2
+Copyright 2020 The Jost Project Authors (https://github.com/indestructible-type/Jost)
+
+public/fonts/Kalam.woff2
+Copyright (c) 2014 Indian Type Foundry (info@indiantypefoundry.com)
+
+public/fonts/Lexend.woff2
+Copyright 2019 The Lexend Project Authors (https://github.com/googlefonts/lexend)
+
+public/fonts/LexendExa.woff2
+Copyright 2019 The Lexend Project Authors (https://github.com/googlefonts/lexend)
+
+public/fonts/Manrope.woff2
+Copyright 2019 The Manrope Project Authors (https://github.com/googlefonts/manrope)
+
+public/fonts/MonaSans.woff2
+Copyright 2022 The Mona Sans Project Authors (https://github.com/github/mona-sans), with Reserved Font Name "Mona"
+
+public/fonts/Montserrat.woff2
+Copyright 2011 The Montserrat Project Authors (https://github.com/JulietaUla/Montserrat)
+
+public/fonts/Newsreader.woff2
+Copyright 2020 The Newsreader Project Authors (http://github.com/productiontype/Newsreader)
+
+public/fonts/Nunito.woff2
+Copyright 2014 The Nunito Project Authors (https://github.com/googlefonts/nunito)
+
+public/fonts/Onest.woff2
+Copyright 2021 The Onest Project Authors (https://github.com/simpals/onest)
+
+public/fonts/Orbitron.woff2
+Copyright 2018 The Orbitron Project Authors (https://github.com/theleagueof/orbitron), with Reserved Font Name: "Orbitron".
+
+public/fonts/Oswald.woff2
+Copyright 2016 The Oswald Project Authors (https://github.com/googlefonts/OswaldFont)
+
+public/fonts/Outfit.woff2
+Copyright 2021 The Outfit Project Authors (https://github.com/Outfitio/Outfit-Fonts)
+
+public/fonts/PassionOne.woff2
+Copyright (c) 2011 Fontstage (info@fontstage.com), with Reserved Font Name "Passion"
+
+public/fonts/PlayfairDisplay.woff2
+Copyright 2017 The Playfair Display Project Authors (https://github.com/clauseggers/Playfair-Display), with Reserved Font Name "Playfair Display".
+
+public/fonts/PlusJakartaSans.woff2
+Copyright 2020 The Plus Jakarta Sans Project Authors (https://github.com/tokotype/PlusJakartaSans)
+
+public/fonts/RedHatDisplay.woff2
+Copyright 2024 The Red Hat Project Authors (https://github.com/RedHatOfficial/RedHatFont)
+
+public/fonts/RobotoFlex.woff2
+Copyright 2017 The Roboto Flex Project Authors (https://github.com/TypeNetwork/Roboto-Flex)
+
+public/fonts/Rubik.woff2
+Copyright 2015 The Rubik Project Authors (https://github.com/googlefonts/rubik)
+
+public/fonts/Saira.woff2
+Copyright 2020 The Saira Project Authors (https://github.com/Omnibus-Type/Saira)
+
+public/fonts/SchibstedGrotesk.woff2
+Copyright 2023 The Schibsted-Grotesk Project Authors (https://github.com/schibsted/schibsted-grotesk)
+
+public/fonts/Silkscreen.woff2
+Copyright 2001 The Silkscreen Project Authors (https://github.com/googlefonts/silkscreen)
+
+public/fonts/Sora.woff2
+Copyright 2019 The Sora Project Authors (https://github.com/sora-xor/sora-font)
+
+public/fonts/SourceSerif4.woff2
+© 2014 - 2021 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.
+
+public/fonts/SpaceGrotesk.woff2
+Copyright 2020 The Space Grotesk Project Authors (https://github.com/floriankarsten/space-grotesk)
+
+public/fonts/SpaceMono.woff2
+Copyright 2016 The Space Mono Project Authors (https://github.com/googlefonts/spacemono)
+
+public/fonts/Syne.woff2
+Copyright 2019 The Syne Project Authors (https://gitlab.com/bonjour-monde/fonderie/syne-typeface)
+
+public/fonts/Tektur.woff2
+Copyright 2023 The Tektur Project Authors (https://www.github.com/hyvyys/Tektur)
+
+public/fonts/Unbounded.woff2
+Copyright 2022 The Unbounded Project Authors (https://github.com/googlefonts/unbounded)
+
+public/fonts/Urbanist.woff2
+Copyright 2021 The Urbanist Project Authors (https://github.com/coreyhu/Urbanist)
+
+public/fonts/VT323.woff2
+Copyright 2011, The VT323 Project Authors (peter.hull@oikoi.com)
+
+public/fonts/YoungSerif.woff2
+Copyright 2023 The Young Serif Project Authors (https://github.com/noirblancrouge/YoungSerif)
+
+public/fonts/ZenKakuGothicNew.woff2
+Copyright 2022 The Zen Project Authors (https://github.com/googlefonts/zen-kakugothic)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
