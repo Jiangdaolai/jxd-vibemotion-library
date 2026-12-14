@@ -4,7 +4,7 @@ chcp 65001 >nul
 title 江小道动效素材库（公开版）
 set "repo=https://github.com/Jiangdaolai/jiangxiaodao-motion-library.git"
 set "dest=%LOCALAPPDATA%\JiangXiaoDao\jiangxiaodao-motion-library"
-if exist "%~dp0desktop.py" if exist "%~dp0bootstrap.py" if exist "%~dp0启动素材库.cmd" (
+if exist "%~dp0data\blobs.json" if exist "%~dp0desktop.py" if exist "%~dp0bootstrap.py" if exist "%~dp0启动素材库.cmd" (
   set "dest=%~dp0."
   goto shortcut
 )
@@ -28,12 +28,11 @@ if exist "%dest%\.git" (
 )
 :shortcut
 pushd "%dest%" || goto failure
-where python.exe >nul 2>&1
-if errorlevel 1 (
-  py -3 -X utf8 desktop.py
-) else (
-  python -X utf8 desktop.py
+if not exist "data\blobs.json" (
+  popd
+  goto failure
 )
+call ".\启动素材库.cmd" --shortcut-only
 if errorlevel 1 (
   popd
   goto failure
