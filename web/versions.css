@@ -47,3 +47,33 @@
   .filterbar select:is(#tag, #cat) { max-width: 45vw; }
   .stage[data-ratio="3:4"] { width: min(100%, 43vh); }
 }
+.resourceMatches {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  flex-wrap: wrap;
+  padding: .75rem 0 1rem;
+}
+.resourceMatches[hidden] { display: none; }
+.resourceMatchesTitle { font-weight: 700; }
+.resourceMatches button { overflow-wrap: anywhere; max-width: 100%; }
+.card.resourceCard {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: .5rem;
+  padding: 1rem;
+  min-width: 0;
+  text-align: left;
+}
+.resourceCard .card-title, .resourceCard .card-meta, .resourceCard code, .resourcePath {
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+.resourceCard code { font-size: .77rem; }
+.resourceCard .card-title, .resourceCard .card-meta { margin: 0; max-width: 100%; }
+.stage:has(.resourceStage) { height: auto; min-height: min(36vh, 460px); }
+.resourceStage { display: grid; grid-template-columns: minmax(0,1fr); width: 100%; justify-items: center; gap: .8rem; padding: .75rem; }
+.resourceStage img { max-height: 36vh; max-width: 100%; object-fit: contain; }
+.stage .resourceStage a { background: var(--paper); color: var(--ink); padding: .55rem .85rem; border-radius: .3rem; }

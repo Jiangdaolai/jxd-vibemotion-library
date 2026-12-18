@@ -18,6 +18,10 @@ for filename in ['terms.tsv','fonts.tsv','words.tsv','atlas.tsv','technical.tsv'
     for line in (DIR/filename).read_text('utf8').splitlines():
         if line.strip():
             key,meaning=line.split('\t' if '\t' in line else ' ',1);CURATED[key.strip().casefold()]=meaning.strip()
+for filename in ('ludots-terms.tsv','objaverse-terms.tsv'):
+    for line in (DIR/filename).read_text('utf8').splitlines():
+        key,meaning,*_ = line.split('\t')
+        CURATED.setdefault(key,meaning)
 DICT=DIR/'labels.zh.json'
 LABELS=json.loads(DICT.read_text('utf8')) if DICT.exists() else {}
 MODEL=None

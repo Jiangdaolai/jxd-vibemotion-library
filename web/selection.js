@@ -92,6 +92,10 @@ $('#pick').onclick=()=>{
       const result=await api('/api/select?'+query);
       if(number!==searchNumber||!answer.isConnected)return;
       answer.replaceChildren(el('p','目录命中 '+result.matchedBeforeCompatibility+' 项。以下候选已核对源码入口与风格兼容性。','small'));
+      if(result.resourceTotal){
+        const params=new URLSearchParams({kind:'resource',q});
+        answer.append(link('另有模型与动作 '+result.resourceTotal.toLocaleString()+' 项 ↗','/?'+params));
+      }
       for(const choice of result.candidates){
         const button=btn('试播',()=>{
           rememberPicker(choice.asset,Boolean(pickerRoute()?.asset));

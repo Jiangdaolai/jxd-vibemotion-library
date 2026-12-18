@@ -1,0 +1,156 @@
+{
+  "light/chime-01-fs186719.mp3": {
+    "title": "Chime 01",
+    "sourceKey": "fs:186719",
+    "license": "BY",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "page": "https://freesound.org/s/186719/",
+    "author": "Andromadax24",
+    "credit": "按条目署名",
+    "desc": "An accidental nudge of a Deagan shaker chime. Could be used as a notification sound or for a message received sort of noise. Recorded with a Neumann U87.",
+    "sha256": "1fcf776be864536746d9f266882c8f2e98a135149bb47e97029c3e0e38750a78"
+  },
+  "text/keyboard-mechanical-press-fs561698.mp3": {
+    "title": "Mechanical keyboard keypress",
+    "sourceKey": "fs:561698",
+    "license": "BY",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "page": "https://freesound.org/s/561698/",
+    "author": "MattRuthSound",
+    "credit": "按条目署名",
+    "desc": "One of a series of varied individual keypresses on a mechanical keyboard.",
+    "sha256": "1d192e20e68b4a3f7ce0308cfa865211a4dcca3bc42cfbc5cdff622f5c11345f"
+  },
+  "ui/waterdrop-click-clean-ui-drop-fs702806.mp3": {
+    "title": "Waterdrop Click - Clean UI Drop",
+    "sourceKey": "fs:702806",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "page": "https://freesound.org/s/702806/",
+    "author": "LilMati",
+    "credit": "免署名",
+    "desc": "Waterdrop Click - Clean UI Drop That fresh waterdrop tap when a button needs to feel smooth. Made for UI buttons, game menus, item selection, inventory taps, mobile apps, water themes, and slick interface sounds.",
+    "sha256": "3f0f9a3278d237a7da20faf23ef0255ff11f5635c20c7b1528f3b389d5df4650"
+  },
+  "text/keyboard-tactile-8-fs766639.mp3": {
+    "title": "Keyboard Tactile 8",
+    "sourceKey": "fs:766639",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "page": "https://freesound.org/s/766639/",
+    "author": "StavSounds",
+    "credit": "免署名",
+    "desc": "A single key press on a tactile mechanical keyboard.",
+    "sha256": "65cae81c6308d9c893ed1512b2dbc39035adc4d75519991c215b97ac41c16b5e"
+  },
+  "ui/ui-bubble-pop-fs878245.mp3": {
+    "title": "UI Bubble Pop",
+    "sourceKey": "fs:878245",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "page": "https://freesound.org/s/878245/",
+    "author": "Qvantor",
+    "credit": "免署名",
+    "desc": "Short bubble pop rising an octave, for pop-ups, likes, chat bubbles and playful buttons. Open its preset in Chisper, a free browser synth, and tweak it to your needs: https://chisper.qvantor.org/?preset=27128f78-8d84-4802-8784-7a4f27503641",
+    "sha256": "4d4f0b9192c5fd0b750f98d0f2ce4d77c2430a8250f0e30ff5fe71ade696c1e3"
+  },
+  "transition/ui-hover-micro-swish-fs878248.mp3": {
+    "title": "UI Hover Micro Swish",
+    "sourceKey": "fs:878248",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "page": "https://freesound.org/s/878248/",
+    "author": "Qvantor",
+    "credit": "免署名",
+    "desc": "Very short airy swish moving a little from left to right, for hovers, swipes and cards. Open its preset in Chisper, a free browser synth, and tweak it to your needs: https://chisper.qvantor.org/?preset=aca36d0d-f69c-454d-8b71-16704878c201",
+    "sha256": "139400a14b62ba2dc238edfd7c8eed5e7710861cdbe8b1288670d8fb0b93a6b8"
+  },
+  "impact/impact-metal-heavy-000-kn.ogg": {
+    "title": "Impact Metal Heavy 000",
+    "sourceKey": "kn:impact-sounds/Audio/impactMetal_heavy_000.ogg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "page": "https://kenney.nl/assets/impact-sounds",
+    "author": "Kenney",
+    "credit": "免署名",
+    "desc": "impact-sounds / impactMetal_heavy_000",
+    "sha256": "e07045693e4a2b3d165c424e3dab4c781d9ff8880a386880ac89a51315d7f831"
+  },
+  "ui/confirmation-001-kn.ogg": {
+    "title": "UI Confirmation 001",
+    "sourceKey": "kn:interface-sounds/Audio/confirmation_001.ogg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "page": "https://kenney.nl/assets/interface-sounds",
+    "author": "Kenney",
+    "credit": "免署名",
+    "desc": "interface-sounds / confirmation_001",
+    "sha256": "063564703b6094d70718a3e787a55cc9141611e4ecd6b6637f8828f79b4a8c3a"
+  },
+  "ui/switch-001-kn.ogg": {
+    "title": "UI Switch 001",
+    "sourceKey": "kn:interface-sounds/Audio/switch_001.ogg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "page": "https://kenney.nl/assets/interface-sounds",
+    "author": "Kenney",
+    "credit": "免署名",
+    "desc": "interface-sounds / switch_001",
+    "sha256": "3b74efad87f1e69dbd1d05c5ad952ab90859b5a3d11da6ec5bd79b4f03b42afa"
+  },
+  "transition/cinematic-whoosh-fast-transition-mk1492.mp3": {
+    "title": "Cinematic whoosh fast transition",
+    "sourceKey": "mk:1492",
+    "license": "Mixkit",
+    "licenseUrl": "https://mixkit.co/license/#sfxFree",
+    "page": "https://mixkit.co/free-sound-effects/discover/whoosh/",
+    "author": "Mixkit",
+    "credit": "免署名",
+    "desc": "Cinematic / Transition / Whoosh",
+    "sha256": "5a20424fb50af5c0eda1c8aecfa2836fd347f5072391c0b3c685dc03dab7ed0d"
+  },
+  "ui/player-jumping-video-game-mk2043.mp3": {
+    "title": "Player jumping in a video game",
+    "sourceKey": "mk:2043",
+    "license": "Mixkit",
+    "licenseUrl": "https://mixkit.co/license/#sfxFree",
+    "page": "https://mixkit.co/free-sound-effects/discover/jump/",
+    "author": "Mixkit",
+    "credit": "免署名",
+    "desc": "Game / Jump / Player / Video Game",
+    "sha256": "9854c9ffca41c980fc39319abd18fa3f17e52c5f175fe701340fe72dc6a9b27d"
+  },
+  "ui/bubble-pop-up-alert-notification-mk2357.mp3": {
+    "title": "Bubble pop up alert notification",
+    "sourceKey": "mk:2357",
+    "license": "Mixkit",
+    "licenseUrl": "https://mixkit.co/license/#sfxFree",
+    "page": "https://mixkit.co/free-sound-effects/discover/notification/",
+    "author": "Mixkit",
+    "credit": "免署名",
+    "desc": "Alerts / Notification / Pop",
+    "sha256": "d87b208f391d35df3c51e36d988f1c24a8017c7a24afeed44849a3aeeacdf91b"
+  },
+  "fluid/soap-bubble-sound-mk2925.mp3": {
+    "title": "Soap bubble sound",
+    "sourceKey": "mk:2925",
+    "license": "Mixkit",
+    "licenseUrl": "https://mixkit.co/license/#sfxFree",
+    "page": "https://mixkit.co/free-sound-effects/discover/pop/",
+    "author": "Mixkit",
+    "credit": "免署名",
+    "desc": "Bubbles / Pop",
+    "sha256": "92a0c7684c96d8609787545f37fc0e26961780558762be368113f0d709da4fae"
+  },
+  "light/relaxing-bell-chime-mk3109.mp3": {
+    "title": "Relaxing bell chime",
+    "sourceKey": "mk:3109",
+    "license": "Mixkit",
+    "licenseUrl": "https://mixkit.co/license/#sfxFree",
+    "page": "https://mixkit.co/free-sound-effects/discover/chime/",
+    "author": "Mixkit",
+    "credit": "免署名",
+    "desc": "Bell / Chimes / Church Bell",
+    "sha256": "8b294a697c2e3396849d2aa1c0d5e40910a876be704791c4a1bcbeefae8ff252"
+  }
+}

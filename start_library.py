@@ -8,13 +8,15 @@ import time
 import urllib.request
 import webbrowser
 import hashlib
-from store import ROOT
+from store import ROOT, CATALOG_VERSION
 
 def ready(port):
     base=f'http://127.0.0.1:{port}'
     try:
         with urllib.request.urlopen(base+'/api/edition',timeout=1) as response:
-            return json.load(response).get('instance')==hashlib.sha256(str(ROOT).encode()).hexdigest()
+            info=json.load(response)
+            return (info.get('instance')==hashlib.sha256(str(ROOT).encode()).hexdigest()
+                    and info.get('catalogVersion')==CATALOG_VERSION)
     except (OSError,ValueError,AttributeError,TypeError):return False
 
 def start():

@@ -5,6 +5,8 @@
 <link rel="stylesheet" href="/web/versions.css">
 <script src="/web/atlas-study.js" defer></script>
 <script src="/web/card-previews.js" defer></script>
+<script src="/web/resources.js" defer></script>
+<script src="/web/sounds.js" defer></script>
 <script src="/web/app.js" defer></script>
 <script src="/web/selection.js" defer></script>
 <script src="/web/import-form.js" defer></script></head>
@@ -27,6 +29,7 @@
 
 <section class="browse">
 <div class="filterbar"><select id="group" aria-label="模板类型"></select><select id="cat" aria-label="素材分类"></select><select id="tag" aria-label="标签"></select><select id="status" aria-label="素材状态"></select><button id="reset">重置</button><label id="formatLabel">预览画幅 <select id="browseFormat" aria-label="预览画幅"><option value="native">原始画幅</option><option value="3:4">竖屏 3∶4</option></select></label><button id="togglePreviews" aria-pressed="false">暂停小窗播放</button><span id="count"></span></div>
+<div id="resourceMatches" class="resourceMatches" aria-live="polite" hidden></div>
 <div id="grid" class="grid" aria-live="polite"></div><button id="more" hidden>加载更多</button></section></main></div>
 
 <dialog id="wechat" aria-labelledby="wechatTitle">
@@ -34,7 +37,7 @@
 <img width="443" height="435" src="/web/assistant-wechat.png" alt="助理微信二维码"><p>添加助理微信进入。</p></dialog>
 
 <dialog id="detail">
-<div class="dhead"><div><h2 id="dTitle"></h2></div><button class="x" data-close aria-label="关闭">×</button></div>
+<div class="dhead"><div><small id="dOrigin" hidden></small><h2 id="dTitle"></h2></div><button class="x" data-close aria-label="关闭">×</button></div>
 <div class="detailbody"><section>
 <div id="switches" class="switches"></div>
 <div class="stage" id="area"></div>

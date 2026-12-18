@@ -16,13 +16,37 @@ import portrait
 
 def info(c):
     counts=dict(c.execute('SELECT kind,count(*) FROM catalog_assets GROUP BY kind'))
+    import ludots
+    sources=[{'id':ludots.ORIGIN, 'label':'开放素材归档库', 'kind':'resource',
+              'url':f'https://github.com/{ludots.REPOSITORY}/tree/{ludots.REVISION}',
+              'version':ludots.REVISION,'count':counts.get('resource',0)}]
     facets={}; tags={}
     for kind in counts:
         facets[kind]=[r[0] for r in c.execute("SELECT DISTINCT json_extract(body,'$.category') FROM catalog_assets WHERE kind=? ORDER BY 1",(kind,))]
         tags[kind]=[r[0] for r in c.execute("SELECT t.value FROM catalog_assets a,json_each(a.body,'$.tags') t WHERE a.kind=? GROUP BY t.value ORDER BY count(*) DESC,t.value LIMIT 60",(kind,))]
+    import objaverse
+    remote=None
+    if objaverse.attach(c):
+        remote=objaverse.metadata(c)
+        counts['resource']=counts.get('resource',0)+remote['count']
+        sources.append({'kind':'resource','id':objaverse.ORIGIN,'label':objaverse.TITLE,'url':objaverse.REPO,
+                        'version':objaverse.REVISION,'count':remote['count']})
+        facets['resource']=list(dict.fromkeys([*facets.get('resource',[]),'三维模型','带动画模型']))
+        tags['resource']=list(dict.fromkeys([*tags.get('resource',[]),*remote['topTags']]))
+    from sound_catalog import catalog as sound_catalog
+    sounds=sound_catalog()
+    counts['sound']=len(sounds.assets)
+    sources.extend(sounds.sources)
+    facets['sound']=sorted({a['category'] for a in sounds.assets.values()})
+    tags['sound']=sorted({t for a in sounds.assets.values() for t in a['tags']})
     labels={v:taxonomy.display(v) for group in [*facets.values(),*tags.values()] for v in group}
+    if remote:
+        translations=objaverse.vocabulary(c)[1]
+        labels.update({v:objaverse.label(v,translations) for v in remote['topTags']})
     states={k:[r[0] for r in c.execute("SELECT DISTINCT json_extract(body,'$.status') FROM catalog_assets WHERE kind=? ORDER BY 1",(k,))] for k in counts}
-    return {'counts':counts,'categories':facets,'tags':tags,'statuses':states,'facetLabels':labels,'total':sum(counts.values())}
+    states['sound']=sorted({a['status'] for a in sounds.assets.values()})
+    if remote and 'indexed' not in states['resource']:states['resource'].append('indexed')
+    return {'counts':counts,'sources':sources,'soundIndexWarnings':sounds.warnings,'categories':facets,'tags':tags,'statuses':states,'facetLabels':labels,'total':sum(counts.values())}
 
 def selection(c,voice='',shot='',style='',context='',limit=6,ratio='',render_only=False):
     if bool(voice)==bool(shot):raise ValueError('请选择口播或分镜描述作为输入')
@@ -59,10 +83,14 @@ def selection(c,voice='',shot='',style='',context='',limit=6,ratio='',render_onl
         out.append({'asset':a['id'],'title':a['title'],'reason':'。'.join(reasons),'evidence':hits,'style':appearance,'compatibleCandidates':[s['id'] for s in matching[:3]],'description':a.get('description',''),'adoptions':a.get('adoptions',0),'category':a['category'],'config':use,'preview':preview})
         if len(out)>=limit:break
     result={'mode':'voice' if voice else 'shot','brief':brief,'style':style,'matchedBeforeCompatibility':len(rows),'candidates':out}
+    if not render_only:
+        count,resources=search(c,brief,kind='resource',limit=limit)
+        result['resourceTotal']=count
+        result['resources']=[{'asset':a['id'],'title':a['title'],'category':a['category'],'config':config(a)} for a in resources]
     return result
 
 def source_text(a):
-    if a['kind']=='font':return json.dumps(config(a),ensure_ascii=False,indent=2)
+    if a['kind'] in ('font','resource','sound'):return json.dumps(config(a),ensure_ascii=False,indent=2)
     if a.get('sourceText'):return a['sourceText']
     if a['id']=='account-wall':
         files=[Path(a['source']).parent/'AccountWall.jsx',Path(a['source']).parent/'motion.js',Path(a['source']).parent/'styles.json']

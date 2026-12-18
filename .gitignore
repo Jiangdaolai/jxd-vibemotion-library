@@ -12,3 +12,4 @@ runtime/retrieval/*/model.onnx
 *.part
 .DS_Store
 Thumbs.db
+!/data/*.sqlite3.part*.gz

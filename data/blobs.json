@@ -8,5 +8,24 @@
   ],
   "sha256": "dd476dd0c2514e9b9be83aeb3853fac0763e0bdf4a71645407587d77c48a2d88",
   "size": 118346824
+ },
+ "data/objaverse/556637099bf4fa79ea7b239d0d9c328b8a2e9ac8/catalog-07b7ee00265f.sqlite3": {
+  "parts": [
+   "catalog-07b7ee00265f.sqlite3.part00.gz",
+   "catalog-07b7ee00265f.sqlite3.part01.gz",
+   "catalog-07b7ee00265f.sqlite3.part02.gz",
+   "catalog-07b7ee00265f.sqlite3.part03.gz",
+   "catalog-07b7ee00265f.sqlite3.part04.gz",
+   "catalog-07b7ee00265f.sqlite3.part05.gz",
+   "catalog-07b7ee00265f.sqlite3.part06.gz",
+   "catalog-07b7ee00265f.sqlite3.part07.gz",
+   "catalog-07b7ee00265f.sqlite3.part08.gz",
+   "catalog-07b7ee00265f.sqlite3.part09.gz",
+   "catalog-07b7ee00265f.sqlite3.part10.gz",
+   "catalog-07b7ee00265f.sqlite3.part11.gz",
+   "catalog-07b7ee00265f.sqlite3.part12.gz"
+  ],
+  "sha256": "ca1af1e4a61e038e36fec280931b147355eeac91fc5551c901032f3c65741972",
+  "size": 431181824
  }
 }

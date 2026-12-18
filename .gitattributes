@@ -10,3 +10,6 @@
 *.png binary
 *.webp binary
 *.gif binary
+*.mp3 binary
+*.ogg binary
+*.wav binary

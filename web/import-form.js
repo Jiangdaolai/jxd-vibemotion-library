@@ -1,5 +1,7 @@
 document.querySelector('#import').onclick=()=>{
- const b=showForm('导入素材'),mode=el('select');select(mode,Object.entries(K).map(([k,v])=>[k,v[0]]));mode.value=kind;
+ const b=showForm('导入素材'),mode=el('select');
+ const importKinds=['template','style','font'];
+ select(mode,importKinds.map(k=>[k,K[k][0]]));mode.value=importKinds.includes(kind)?kind:'template';
  const title=label(b,'素材名称',el('input'));title.placeholder='例如，标题逐字展开';label(b,'素材库',mode);
  const templateType=el('select');select(templateType,[['source','标准组件'],['replica','已确认复刻 · 同源码横竖四版']]);label(b,'模板形态',templateType);
  const category=label(b,'分类',el('input')),tags=label(b,'标签（用顿号或逗号分隔）',el('input')),version=label(b,'版本',el('input'));version.value='1.0.0';

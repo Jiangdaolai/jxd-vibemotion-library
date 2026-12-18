@@ -13,7 +13,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, quote, unquote, urlsplit
 
-from store import portable, ROOT, connect, config, dump, get, record, search
+from store import CATALOG_VERSION, portable, ROOT, connect, config, dump, get, record, search
 from operations import info, selection, source_text, import_item
 from source_preview import bundle, resolve_spec, variation, playback_asset, portrait_entry
 import atlas
@@ -23,6 +23,7 @@ import replicas
 import portrait
 import taxonomy
 import font_cache
+import sound_catalog
 
 
 WEB=ROOT/'web'
@@ -82,6 +83,15 @@ def brief(a):
     small={k:a[k] for k in FIELDS if k in a}
     small['categoryLabel']=taxonomy.display(a.get('category',''))
     small['tagLabels']=a.get('tagLabels') if 'tagLabels' in a else [taxonomy.display(v) for v in a.get('tags',[])]
+    if a['kind'] in ('sound','resource'):
+        small['origin']=a['origin']
+    if a['origin']=='objaverse':
+        small.update(packTitle=a['packTitle'],sourceUid=a['sourceUid'],author=a['author'],
+                     animationCount=a['animationCount'],licenseLabel=a['licenseLabel'])
+    elif a['kind']=='resource':
+        small.update(packTitle=a['packTitle'],archiveEntry=a['archiveEntry'])
+    elif a['kind']=='sound':
+        small.update({k:a[k] for k in ('sourceKey','nativeName','durationSec','licenseLabel','url','remotePreview')})
     if a.get('replica'):small['hasReplica']=True
     if a.get('searchEvidence'):small['searchEvidence']=a['searchEvidence']
     if a['kind']=='template':small['hasPortrait']=True
@@ -133,7 +143,7 @@ class LibraryHandler(BaseHTTPRequestHandler):
         if host not in ('localhost','127.0.0.1'):return self.emit(403)
         u=urlsplit(self.path);path=unquote(u.path);query={k:v[-1] for k,v in parse_qs(u.query,keep_blank_values=True).items()}
         with closing(connect()) as c:
-            if path=='/api/edition':return self.json({'name':'江小道动效素材库','edition':'public','instance':hashlib.sha256(str(ROOT).encode()).hexdigest()})
+            if path=='/api/edition':return self.json({'name':'江小道动效素材库','edition':'public','catalogVersion':CATALOG_VERSION,'instance':hashlib.sha256(str(ROOT).encode()).hexdigest()})
             if path=='/':return self.file(WEB/'index.html','text/html; charset=utf-8')
             if path.startswith('/web/'):return self.file(inside(WEB,path[5:]))
             if path.startswith('/font-face/') and path.endswith('.woff2'):
@@ -141,11 +151,16 @@ class LibraryHandler(BaseHTTPRequestHandler):
             if path.startswith('/files/previews/'):return self.file(inside(ROOT/'previews',path[16:]))
             if path.startswith('/public/'):
                 _,_,origin,rel=path.split('/',3);return self.file(inside(BASES[origin],rel))
+            if path=='/api/model-directory':
+                import objaverse
+                return self.file(objaverse.directory()/'active.json','application/json; charset=utf-8')
             if path=='/api/stats':return self.json(info(c))
             if path=='/api/featured':return self.json([brief(get(c,id)) for id in FEATURED if c.execute('SELECT 1 FROM assets WHERE id=? AND deleted=0',(id,)).fetchone()])
             if path=='/api/search':
                 total,rows=search(c,query.get('q',''),*[query.get(k,'') for k in ('kind','origin','tag','context','status','category')],offset=max(0,int(query.get('offset',0))),limit=max(1,min(80,int(query.get('limit',30)))),style=query.get('style',''))
                 result={'total':total,'items':[brief(a) for a in rows]}
+                if query.get('kind')=='sound':
+                    result['sourceLinks']=sound_catalog.links(*(query.get(k,'') for k in ('q','origin','category','tag')))
                 return self.json(result)
             if path=='/api/select':return self.json(selection(c,**{k:v for k,v in query.items() if k in ('voice','shot','style','context','ratio')}))
             if re.fullmatch(r'/(?:api/(?:assets|config|code|media|poster|portrait-poster)|preview|bundle)/[^/]+',path):
@@ -155,6 +170,12 @@ class LibraryHandler(BaseHTTPRequestHandler):
                 if a['origin']=='atlas' and op in ('assets','code'):a=atlas.enrich(a)
                 if op=='assets':
                     rows=dict(c.execute("SELECT decision,count(*) FROM choices WHERE asset=? GROUP BY decision",(id,)))
+                    if a['kind'] in ('sound','resource'):
+                        detail=portable({**a,**brief(a),'decisions':rows,'versions':[a['version']]})
+                        if a['origin']=='ludots':
+                            from ludots import local_source
+                            detail['localSource']=local_source(a)
+                        return self.json(detail)
                     extra={k:a[k] for k in ('instructions','prompt','params','defaults','symbol','deps','styles','palette','paletteDemo','stylesheet','motionDesign','compareOriginal','compatible','nativePreviewLabel','replica','fps','width','height') if k in a}
                     if a.get('variations'):
                         extra['variations']=[{k:v[k] for k in ('key','type','label','url') if k in v}|{'hasCode':bool(v.get('source'))} for v in a['variations']]
@@ -168,7 +189,7 @@ class LibraryHandler(BaseHTTPRequestHandler):
                     return self.file(Path(a['posterPath']))
                 if op=='portrait-poster' and a['kind']=='template':
                     return self.file(portrait.cover_path(a),'image/jpeg')
-                if op=='media':return self.file(Path(a['mediaPath']))
+                if op=='media':return self.file(sound_catalog.local_media(a) if a['kind']=='sound' else Path(a['mediaPath']))
                 if op=='preview':
                     if a.get('engine')=='binding':query['style']=a['id'];a=get(c,a['target'])
                     script=portrait.query_url('bundle',a,query)
@@ -188,11 +209,30 @@ class LibraryHandler(BaseHTTPRequestHandler):
             if self.command=='DELETE' and path.startswith('/api/assets/'):
                 id=path.rsplit('/',1)[-1]
                 a=get(c,id)
+                if a['kind'] in ('sound','resource'):
+                    return self.json({'error':'音效和模型目录为只读索引'},405)
                 c.execute('UPDATE assets SET deleted=1 WHERE id=?',(id,));c.commit();return self.json({'deleted':id})
             if self.headers.get_content_type()!='application/json':return self.emit(415)
             size=int(self.headers.get('Content-Length','0'))
             if size<=0 or size>90*1024*1024:raise ValueError('导入文件超过限制或为空')
             d=json.loads(self.rfile.read(size))
+            if path=='/api/pixabay-search' and self.command=='POST':
+                import pixabay_bridge
+                if not isinstance(d,dict):
+                    raise ValueError("检索请求缺少关键词")
+                try:
+                    return self.json(pixabay_bridge.discover(d.get('q')))
+                except (RuntimeError, TimeoutError) as exc:
+                    return self.json({'error':str(exc)},503)
+            if path.startswith('/api/source-fetch/') and self.command=='POST':
+                from ludots import fetch_source
+                if not isinstance(d,dict):raise ValueError('需要提供素材版本')
+                asset=get(c,path.rsplit('/',1)[-1],d.get('version'))
+                if asset['origin']!='ludots':raise ValueError('本条目不支持拉取素材包')
+                try:
+                    return self.json(fetch_source(asset))
+                except (OSError,RuntimeError,TimeoutError) as exc:
+                    return self.json({'error':'无法获取原始素材包，请检查网络并重试。'},503)
             if path=='/api/import':
                 imported=import_item(c,d);c.commit()
                 return self.json(brief(imported),201)
