@@ -10,7 +10,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 PROJECT = ROOT
 KINDS = ('template', 'style', 'font')  # 本地导入支持的类型
-CATALOG_VERSION = '1.1.0'
+CATALOG_VERSION = (ROOT/'VERSION').read_text('utf8').strip()
 DB = ROOT/'runtime/local/library.sqlite3'
 LOCK = threading.Lock()
 _READY = False
@@ -90,7 +90,12 @@ def connect():
                 if a['kind'] not in KINDS:raise ValueError('目录包含不支持的板块')
                 body=dump(a)
                 c.execute('INSERT OR IGNORE INTO versions VALUES(?,?,?)',(a['id'],a['version'],body))
-                c.execute('INSERT OR IGNORE INTO assets(id,kind,origin,body) VALUES(?,?,?,?)',(a['id'],a['kind'],a['origin'],body))
+                # 更新同一编号的内置模板，保留本地导入、删除标记和选用记录。
+                c.execute("""INSERT INTO assets(id,kind,origin,body) VALUES(?,?,?,?)
+                             ON CONFLICT(id) DO UPDATE SET
+                                 kind=excluded.kind, origin=excluded.origin, body=excluded.body
+                             WHERE assets.origin!='user' AND assets.body!=excluded.body""",
+                          (a['id'],a['kind'],a['origin'],body))
             load_resources(c)
         _READY=True
     return c
@@ -144,7 +149,9 @@ def evidence(query,a):
         if trigger and hits:related.append({'query':trigger,'indexed':hits[:4]})
     return {'direct':direct,'related':related}
 
-def search(c,query="",kind="",origin="",tag="",context="",status="",category="",offset=0,limit=48,style="",*,for_binding=False):
+def search(c,query="",kind="",origin="",tag="",context="",status="",category="",offset=0,limit=48,style="",*,for_binding=False,mode=''):
+    if mode and (mode!='semantic' or kind!='template' or not query.strip()):
+        raise ValueError('纯向量检索需要 mode=semantic、kind=template 和非空的 q。')
     external=None
     if kind in ('','resource') and origin in ('','objaverse') and not for_binding:
         import objaverse
@@ -187,6 +194,12 @@ def search(c,query="",kind="",origin="",tag="",context="",status="",category="",
     motions={}
     if qs and kind=='template':
         from motion_search import descriptive,rank as rank_motion,NOISE
+        if mode=='semantic':
+            motions=rank_motion(qs,assets,semantic_only=True)
+            assets.sort(key=lambda a:(-motions[a['id']][0],a['id']))
+            return len(assets),[{**a,'searchEvidence':motions[a['id']][1],
+                                  'adoptions':preferences.get(a['id'],(0,0))[0]}
+                                for a in assets[offset:offset+limit]]
         if descriptive(qs):
             motions=rank_motion(qs,assets)
             words=words-NOISE

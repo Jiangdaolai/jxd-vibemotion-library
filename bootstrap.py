@@ -26,9 +26,11 @@ def project_path(base, rel):
     return path
 
 
-def unpack():
+def unpack(*, model_only=False):
     items = json.loads((SEED/'blobs.json').read_text('utf8'))
     for rel, info in items.items():
+        if model_only and not rel.startswith('runtime/retrieval/'):
+            continue
         target = project_path(ROOT, rel)
         if target.is_file() and target.stat().st_size == info['size'] and digest(target) == info['sha256']:
             continue
@@ -62,6 +64,13 @@ def install():
         print('正在安装动效预览依赖。', flush=True)
         subprocess.run([npm, 'ci', '--no-fund', '--no-audit', '--prefer-offline'], cwd=rt, check=True)
         marker.write_text(lock)
+    return install_search()
+
+
+def install_search():
+    """命令行检索和桌面入口共用同一套模型依赖。"""
+    if sys.version_info < (3,11):
+        sys.exit('请安装 Python（程序运行环境）3.11 或更高版本。')
     env = ROOT/'.venv'
     python = env/('Scripts/python.exe' if os.name == 'nt' else 'bin/python')
     if not python.is_file():
@@ -69,8 +78,8 @@ def install():
     lock = digest(ROOT/'requirements.txt')
     marker = env/'.catalog-lock'
     if not marker.is_file() or marker.read_text() != lock:
-        print('正在安装本机语义检索依赖。', flush=True)
-        subprocess.run([str(python), '-m','pip','install','--disable-pip-version-check','-r',str(ROOT/'requirements.txt')],check=True)
+        print('正在安装本机语义检索依赖。', file=sys.stderr, flush=True)
+        subprocess.run([str(python), '-m','pip','install','--disable-pip-version-check','-r',str(ROOT/'requirements.txt')],check=True,stdout=sys.stderr)
         marker.write_text(lock)
     return python
 

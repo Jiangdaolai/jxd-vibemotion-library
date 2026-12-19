@@ -24,9 +24,12 @@ import portrait
 import taxonomy
 import font_cache
 import sound_catalog
+from motion_search import SemanticUnavailable
+import updates
 
 
 WEB=ROOT/'web'
+RUNNING_REVISION=updates.revision()
 class LibraryServer(ThreadingHTTPServer):
     # A portrait gallery loads its covers and players concurrently.
     request_queue_size=64
@@ -100,6 +103,24 @@ def brief(a):
         small['customPreview']=True
     return small
 
+def search_response(c,query):
+    """网页与命令行共用同一套筛选、向量排序和返回字段。"""
+    mode=query.get('mode','')
+    total,rows=search(c,query.get('q',''),*[query.get(k,'') for k in ('kind','origin','tag','context','status','category')],
+                      offset=max(0,int(query.get('offset',0))),limit=max(1,min(80,int(query.get('limit',30)))),
+                      style=query.get('style',''),mode=mode)
+    result={'total':total,'items':[brief(a) for a in rows]}
+    if mode=='semantic':
+        result['mode']=mode
+        for item,a in zip(result['items'],rows):
+            item['config']=config(a)
+            if key:=item['searchEvidence']['variation']:
+                item['config']['variation']=key
+    if query.get('kind')=='sound':
+        result['sourceLinks']=sound_catalog.links(*(query.get(k,'') for k in ('q','origin','category','tag')))
+    return result
+
+
 def inside(base,rel):
     p=(base/rel).resolve()
     if not p.is_relative_to(base.resolve()) or not p.is_file():raise KeyError(rel)
@@ -112,7 +133,7 @@ def player_page(a,params,still=False,start=0,playing=True,script=None,card=False
     return '<!doctype html><html><meta charset=utf-8><style>*{box-sizing:border-box}html,body,#stage{height:100%;margin:0;background:#11151b;color:#f5f4ea;color-scheme:dark}#error{position:absolute;bottom:2%;font:14px system-ui;padding:8px;color:#f6caa1}</style><div id="stage"></div><div id="error"></div><script src="/web/canvas-compat.js"></script><script>window.sceneSettings='+opts+';window.remotion_staticBase='+dump(pref)+';window.addEventListener("error",e=>{document.querySelector("#error").textContent=e.message||"预览加载失败"})</script>'+bridge+'<script crossorigin="anonymous" src="'+html.escape(script or '/bundle/'+a['id'],quote=True)+'"></script></html>'
 
 class LibraryHandler(BaseHTTPRequestHandler):
-    server_version='MotionDesk/1.0'
+    server_version='MotionDesk/'+CATALOG_VERSION
     def log_message(self,*args):pass
     def emit(self,status,content=b'',mime='application/json; charset=utf-8'):
         if not isinstance(content,bytes):content=content.encode('utf8')
@@ -142,8 +163,17 @@ class LibraryHandler(BaseHTTPRequestHandler):
         host=self.headers.get('Host','').split(':')[0]
         if host not in ('localhost','127.0.0.1'):return self.emit(403)
         u=urlsplit(self.path);path=unquote(u.path);query={k:v[-1] for k,v in parse_qs(u.query,keep_blank_values=True).items()}
+        if path=='/api/updates':
+            if RUNNING_REVISION!=updates.revision():
+                return self.json({'status':'restart'})
+            try:
+                return self.json(updates.check(force=query.get('refresh')=='1'))
+            except updates.UpdateError as exc:
+                return self.json({'status':'error','error':str(exc)},503)
         with closing(connect()) as c:
-            if path=='/api/edition':return self.json({'name':'江小道动效素材库','edition':'public','catalogVersion':CATALOG_VERSION,'instance':hashlib.sha256(str(ROOT).encode()).hexdigest()})
+            if path=='/api/edition':
+                return self.json({'name':'江小道动效素材库','edition':'public','catalogVersion':CATALOG_VERSION,
+                                  'revision':RUNNING_REVISION,'instance':hashlib.sha256(str(ROOT).encode()).hexdigest()})
             if path=='/':return self.file(WEB/'index.html','text/html; charset=utf-8')
             if path.startswith('/web/'):return self.file(inside(WEB,path[5:]))
             if path.startswith('/font-face/') and path.endswith('.woff2'):
@@ -156,12 +186,7 @@ class LibraryHandler(BaseHTTPRequestHandler):
                 return self.file(objaverse.directory()/'active.json','application/json; charset=utf-8')
             if path=='/api/stats':return self.json(info(c))
             if path=='/api/featured':return self.json([brief(get(c,id)) for id in FEATURED if c.execute('SELECT 1 FROM assets WHERE id=? AND deleted=0',(id,)).fetchone()])
-            if path=='/api/search':
-                total,rows=search(c,query.get('q',''),*[query.get(k,'') for k in ('kind','origin','tag','context','status','category')],offset=max(0,int(query.get('offset',0))),limit=max(1,min(80,int(query.get('limit',30)))),style=query.get('style',''))
-                result={'total':total,'items':[brief(a) for a in rows]}
-                if query.get('kind')=='sound':
-                    result['sourceLinks']=sound_catalog.links(*(query.get(k,'') for k in ('q','origin','category','tag')))
-                return self.json(result)
+            if path=='/api/search':return self.json(search_response(c,query))
             if path=='/api/select':return self.json(selection(c,**{k:v for k,v in query.items() if k in ('voice','shot','style','context','ratio')}))
             if re.fullmatch(r'/(?:api/(?:assets|config|code|media|poster|portrait-poster)|preview|bundle)/[^/]+',path):
                 id=path.rsplit('/',1)[-1];a=get(c,id,query.get('version'));op=path.split('/')[-2]
@@ -205,6 +230,23 @@ class LibraryHandler(BaseHTTPRequestHandler):
         host=self.headers.get('Host','')
         if host.split(':')[0] not in ('localhost','127.0.0.1') or self.headers.get('Origin','http://'+host)!='http://'+host:return self.emit(403)
         path=urlsplit(self.path).path
+        if path=='/api/updates':
+            if self.command!='POST' or self.headers.get('Origin')!='http://'+host:
+                return self.emit(403)
+            if self.headers.get_content_type()!='application/json':
+                return self.emit(415)
+            size=int(self.headers.get('Content-Length','0'))
+            if not 0<size<=1024:
+                return self.emit(400)
+            data=json.loads(self.rfile.read(size))
+            if not isinstance(data,dict) or data.get('confirm') is not True:
+                return self.json({'error':'需要确认更新。'},400)
+            if RUNNING_REVISION!=updates.revision():
+                return self.json({'status':'restart'})
+            try:
+                return self.json(updates.apply(data.get('latest')))
+            except updates.UpdateError as exc:
+                return self.json({'error':str(exc)},409)
         with closing(connect()) as c:
             if self.command=='DELETE' and path.startswith('/api/assets/'):
                 id=path.rsplit('/',1)[-1]
@@ -244,6 +286,7 @@ class LibraryHandler(BaseHTTPRequestHandler):
             if self.command in ('GET','HEAD'):self.serve()
             else:self.write()
         except (BrokenPipeError,ConnectionResetError,ConnectionAbortedError):pass
+        except SemanticUnavailable as e:self.json({'error':str(e)},503)
         except (KeyError,FileNotFoundError,IsADirectoryError):self.json({'error':'未找到条目或文件'},404)
         except (ValueError,TypeError,OverflowError,sqlite3.IntegrityError) as e:self.json({'error':str(e)},400)
         except Exception:

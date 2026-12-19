@@ -156,7 +156,11 @@ def similarities(q,docs):
         scores=np.einsum('ij,j->i',np.stack([VECTORS[k] for k in keys]),query_vector(q))
         return dict(zip(keys,map(float,scores)))
 
-def rank(q,assets):
+class SemanticUnavailable(RuntimeError):
+    """调用方要求纯向量排序时，不能无声退回关键词检索。"""
+
+
+def rank(q,assets,*,semantic_only=False):
     """相似度负责跨语言召回；局部动作、顺序和经过核对的试播事实负责重排。"""
     negative=set()
     for name in concepts(q):
@@ -165,7 +169,14 @@ def rank(q,assets):
             negative.add(name)
     query_actions=[x for x in concepts(q) if x not in negative]
     groups=[(a,material(a)) for a in assets]
-    sims=similarities(q,[d for _,docs in groups for d in docs])
+    try:
+        sims=similarities(q,[d for _,docs in groups for d in docs])
+    except Exception as exc:
+        if not semantic_only:
+            raise
+        raise SemanticUnavailable('本机向量计算失败，请检查模型、依赖和缓存目录。') from exc
+    if semantic_only and groups and not sims:
+        raise SemanticUnavailable('本机语义模型或依赖未就绪，请先运行 search.py 或启动素材库。')
     ranked={}
     for a,docs in groups:
         best=None
@@ -186,7 +197,9 @@ def rank(q,assets):
                 if note.get('endFocus')=='target':score+=2
                 elif note.get('endFocus')=='overview':score-=2
             score-=7*len(negative.intersection(indexed))
-            evidence={'actions':matched,'ordered':ordered,'semantic':round(sem,3),
+            if semantic_only:
+                score=sem
+            evidence={'actions':matched,'ordered':ordered,'semantic':round(sem,6 if semantic_only else 3),
                       'stages':note.get('stages',[]),'use':note.get('use',''),'variation':note.get('variation','')}
             if best is None or score>best[0]:best=(score,evidence)
         ranked[a['id']]=best

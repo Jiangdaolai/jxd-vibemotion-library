@@ -8,6 +8,7 @@
 <script src="/web/resources.js" defer></script>
 <script src="/web/sounds.js" defer></script>
 <script src="/web/app.js" defer></script>
+<script src="/web/updates.js" defer></script>
 <script src="/web/selection.js" defer></script>
 <script src="/web/import-form.js" defer></script></head>
 <body>
@@ -18,7 +19,8 @@
 </button></aside>
 <main><header>
 <div class="route">江小道动效素材库 <i>/</i> <b id="route">动效模板</b></div>
-<div class="actions"><button id="pick">&#25353;&#25551;&#36848;&#36873;&#22411;</button><button class="primary" id="import">＋ 导入素材</button></div></header>
+<div class="actions"><button id="checkUpdates">检查更新</button><button id="pick">按描述选型</button><button class="primary" id="import">＋ 导入素材</button></div></header>
+<section id="updateNotice" aria-live="polite" aria-label="公开版更新" hidden></section>
 
 <section class="intro"><div><h1 id="title">动效模板</h1><p id="intro">按画面动作查找源码、试播并复制调用配置。</p></div><label class="search"><span aria-hidden="true"></span><input id="q" type="search" placeholder="搜索动效、用途或标签" aria-label="搜索素材"></label></section>
 

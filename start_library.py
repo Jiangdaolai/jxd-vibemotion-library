@@ -9,6 +9,9 @@ import urllib.request
 import webbrowser
 import hashlib
 from store import ROOT, CATALOG_VERSION
+from updates import revision
+
+REVISION = revision()
 
 def ready(port):
     base=f'http://127.0.0.1:{port}'
@@ -16,7 +19,8 @@ def ready(port):
         with urllib.request.urlopen(base+'/api/edition',timeout=1) as response:
             info=json.load(response)
             return (info.get('instance')==hashlib.sha256(str(ROOT).encode()).hexdigest()
-                    and info.get('catalogVersion')==CATALOG_VERSION)
+                    and info.get('catalogVersion')==CATALOG_VERSION
+                    and info.get('revision')==REVISION)
     except (OSError,ValueError,AttributeError,TypeError):return False
 
 def start():

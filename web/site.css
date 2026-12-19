@@ -69,6 +69,26 @@ a { color: var(--ink); text-underline-offset: .22em; }
 .actions button, .facts button { font-size: 12px; }
 .primary { background: var(--ink); color: var(--white); border-color: var(--ink); font-weight: 650; }
 .primary:hover { background: var(--dark-panel); border-color: var(--ink); }
+#updateNotice {
+  display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap;
+  gap: 12px; margin-top: 18px; padding: 15px 18px; border: 1px solid var(--line-strong);
+  border-left: 4px solid var(--signal); border-radius: 8px; background: var(--white);
+}
+#updateNotice > div:first-child { flex: 1 1 290px; }
+#updateNotice strong { font-size: 15px; }
+#updateNotice p { margin: 3px 0 0; color: var(--muted); font-size: 13px; }
+#updateNotice .actions { align-items: center; font-size: 12px; }
+#updateNotice a:first-child { margin-right: 8px; }
+#updateNotice a.primary { padding: 9px 14px; border-radius: 6px; text-decoration: none; }
+@media (max-width:760px) {
+  .route i,.route b { display: none; }
+  .actions button { padding-inline: 8px; }
+}
+@media (max-width:365px) {
+  .shell header { justify-content: flex-end; }
+  .route { display: none; }
+  #updateNotice { padding: 12px; }
+}
 .intro { display: flex; align-items: center; justify-content: space-between; gap: 20px; margin: 32px 0 24px; }
 .intro h1 { margin: 0; font-size: clamp(31px, 3.3vw, 48px); line-height: 1.16; letter-spacing: -.045em; }
 .intro p { margin: 9px 0 0; color: var(--muted); font-size: 13px; }
